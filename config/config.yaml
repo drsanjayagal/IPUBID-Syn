@@ -1,0 +1,68 @@
+# IPUBID-Syn — global configuration
+schema_version: 1
+
+project:
+  name: "IPUBID-Syn"
+  version: "0.1.0"
+  description: "Machine learning blockchain decision support framework for digital marketing and DeFi in Indian private universities using synthetic data"
+
+paths:
+  data_raw: "data/raw"
+  data_processed: "data/processed"
+  data_synthetic: "data/synthetic"
+  data_metadata: "data/metadata"
+  models_trained: "models/trained"
+  models_metadata: "models/metadata"
+  results_metrics: "results/metrics"
+  results_statistical_tests: "results/statistical_tests"
+  results_model_comparison: "results/model_comparison"
+  results_figures: "results/figures"
+  results_tables: "results/tables"
+  results_logs: "results/logs"
+  reports: "reports"
+  config: "config"
+
+runtime:
+  default_profile: "standard"
+  n_jobs: 4
+  chunk_size: 50000
+  max_rows_in_memory: 200000
+  resume: true
+  fail_fast: false
+  encoding: "utf-8"
+
+seeds:
+  master: 42
+  experiment_seeds: [42, 43, 44, 45, 46]
+  component_seed_names:
+    - universities
+    - students
+    - marketing
+    - blockchain
+    - tokenomics
+    - defi
+    - decisions
+    - split
+    - model
+    - bootstrap
+
+logging:
+  level: "INFO"
+  to_console: true
+  to_file: true
+  log_filename: "ipubid_syn.log"
+  format: "%(asctime)s | %(levelname)-8s | %(name)s | %(message)s"
+  date_format: "%Y-%m-%d %H:%M:%S"
+
+optional_components:
+  enable_optional_models: false
+  enable_graph_features: false
+  enable_temporal_models: false
+  enable_parquet: false
+
+validation:
+  enforce_foreign_keys: true
+  check_hash_chains: true
+  check_value_ranges: true
+  check_uniqueness: true
+  check_dtypes: true

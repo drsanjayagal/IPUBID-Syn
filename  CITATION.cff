@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use IPUBID-Syn or the Indian Private University Blockchain Intelligence Dataset, please cite this repository."
+title: "IPUBID-Syn: A Machine Learning-Based Blockchain Decision Support Framework for Digital Marketing and DeFi in Indian Private Universities Using Synthetic Data"
+abstract: >-
+  IPUBID-Syn is a research software framework and synthetic dataset generator for
+  machine-learning-driven decision support in blockchain-enabled higher-education
+  ecosystems. It integrates digital marketing analytics, student engagement analytics,
+  token-based loyalty mechanisms, blockchain transaction intelligence, DeFi-inspired risk
+  analytics, explainable AI, and institutional decision support. All data are programmatically
+  generated and do not describe real institutions, students, or financial activity.
+authors:
+  - family-names: "Agal"
+    given-names: "Sanjay"
+    website: "https://github.com/drsanjayagal"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/drsanjayagal/IPUBID-Syn"
+keywords:
+  - machine learning
+  - blockchain
+  - digital marketing
+  - decentralized finance
+  - explainable AI
+  - higher education
+  - synthetic data
+  - decision support
+type: software

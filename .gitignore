@@ -1,0 +1,84 @@
+# ---------------------------------------------------------------------------
+# IPUBID-Syn — generated artifacts are never committed
+# ---------------------------------------------------------------------------
+
+# Generated datasets (all profiles)
+data/raw/*
+data/processed/*
+data/synthetic/*
+data/metadata/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/synthetic/.gitkeep
+!data/metadata/.gitkeep
+
+# Trained models and metadata
+models/trained/*
+models/metadata/*
+!models/trained/.gitkeep
+!models/metadata/.gitkeep
+
+# Results
+results/metrics/*
+results/statistical_tests/*
+results/model_comparison/*
+results/figures/*
+results/tables/*
+results/logs/*
+!results/metrics/.gitkeep
+!results/statistical_tests/.gitkeep
+!results/model_comparison/.gitkeep
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+!results/logs/.gitkeep
+
+# Generated reports (keep the directory structure)
+reports/manuscript_tables/*
+reports/manuscript_figures/*
+!reports/manuscript_tables/.gitkeep
+!reports/manuscript_figures/.gitkeep
+
+# Notebook checkpoints and outputs
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local secrets and machine-specific overrides
+.env
+config/local.yaml

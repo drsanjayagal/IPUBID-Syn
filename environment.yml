@@ -1,0 +1,9 @@
+name: ipubid-syn
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - pip>=24.0
+  - pip:
+      - -r requirements.txt

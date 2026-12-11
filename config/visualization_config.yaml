@@ -1,0 +1,106 @@
+# IPUBID-Syn — visualization configuration
+schema_version: 1
+
+global:
+  dpi: 600
+  export_formats: ["png", "pdf", "svg"]
+  figure_dir: "results/figures"
+  style: "seaborn-v0_8-whitegrid"
+  font_family: "DejaVu Sans"
+  font_size: 10
+  title_size: 12
+  label_size: 10
+  legend_size: 9
+  tick_size: 9
+  line_width: 1.5
+  tight_layout: true
+  transparent: false
+  bbox_inches: "tight"
+
+palette:
+  primary: "#1f4e79"
+  secondary: "#2e75b6"
+  accent: "#c55a11"
+  success: "#548235"
+  warning: "#bf9000"
+  danger: "#c00000"
+  neutral: "#7f7f7f"
+  sequence: ["#1f4e79", "#2e75b6", "#5b9bd5", "#9dc3e6", "#c55a11", "#ed7d31", "#f4b183", "#548235", "#a9d18e", "#bf9000"]
+  model_colors:
+    logistic_regression: "#1f4e79"
+    decision_tree: "#2e75b6"
+    random_forest: "#5b9bd5"
+    gradient_boosting: "#9dc3e6"
+    xgboost: "#c55a11"
+    lightgbm: "#ed7d31"
+    svm: "#bf9000"
+
+figure_sizes:
+  default: [8, 6]
+  wide: [12, 6]
+  tall: [6, 10]
+  square: [8, 8]
+  small: [6, 4]
+
+figures:
+  system_architecture:
+    filename: "fig01_system_architecture"
+    size: [14, 10]
+  dataset_generation_architecture:
+    filename: "fig02_dataset_generation_architecture"
+    size: [14, 10]
+  blockchain_architecture:
+    filename: "fig03_blockchain_architecture"
+    size: [12, 8]
+  dataset_distribution:
+    filename: "fig04_dataset_distributions"
+    size: [12, 10]
+  correlation_matrix:
+    filename: "fig05_correlation_matrix"
+    size: [12, 12]
+    cmap: "RdBu_r"
+    annotate: false
+  model_performance_comparison:
+    filename: "fig06_model_performance_comparison"
+    size: [12, 6]
+  roc_curves:
+    filename: "fig07_roc_curves"
+    size: [8, 8]
+  precision_recall_curves:
+    filename: "fig08_precision_recall_curves"
+    size: [8, 8]
+  confusion_matrices:
+    filename: "fig09_confusion_matrices"
+    size: [12, 10]
+    cmap: "Blues"
+  shap_feature_importance:
+    filename: "fig10_shap_feature_importance"
+    size: [10, 8]
+  ablation_analysis:
+    filename: "fig11_ablation_analysis"
+    size: [10, 6]
+  robustness_analysis:
+    filename: "fig12_robustness_analysis"
+    size: [12, 6]
+  confidence_intervals:
+    filename: "fig13_confidence_intervals"
+    size: [10, 6]
+  decision_support_comparison:
+    filename: "fig14_decision_support_comparison"
+    size: [12, 6]
+
+plot_defaults:
+  grid_alpha: 0.3
+  grid_linewidth: 0.5
+  marker_size: 5
+  bar_width: 0.7
+  box_width: 0.6
+  error_bar_capsize: 3
+  alpha_fill: 0.25
+
+table_export:
+  csv_separator: ","
+  latex_booktabs: true
+  latex_caption_prefix: "Table"
+  float_format: "%.4f"
+  include_index: false

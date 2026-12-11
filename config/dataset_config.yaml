@@ -1,0 +1,195 @@
+# IPUBID-Syn — dataset generation configuration
+schema_version: 1
+
+# ---------------------------------------------------------------------------
+# Temporal extent. Monthly periods drive the decision-support dataset.
+# ---------------------------------------------------------------------------
+temporal:
+  start_date: "2023-01-01"
+  end_date: "2024-12-31"
+  periods: 24
+  business_hours:
+    start_hour: 8
+    end_hour: 22
+
+# ---------------------------------------------------------------------------
+# Dataset profiles. Row counts are exact for students and approximate for
+# event datasets (marketing, blockchain, token, DeFi), which are drawn from
+# a Poisson process over the temporal extent and then trimmed to the target.
+# ---------------------------------------------------------------------------
+profiles:
+  lightweight:
+    universities: 5
+    students: 5000
+    marketing_rows: 10000
+    blockchain_transactions: 10000
+    token_transactions: 3000
+    defi_transactions: 2500
+    decision_periods: 24
+  standard:
+    universities: 20
+    students: 50000
+    marketing_rows: 100000
+    blockchain_transactions: 150000
+    token_transactions: 30000
+    defi_transactions: 25000
+    decision_periods: 24
+  extended:
+    universities: 50
+    students: 100000
+    marketing_rows: 300000
+    blockchain_transactions: 500000
+    token_transactions: 100000
+    defi_transactions: 80000
+    decision_periods: 24
+
+# ---------------------------------------------------------------------------
+# Missing-value simulation. Applied independently per column after generation.
+# Columns are named "<dataset>.<column>".
+# ---------------------------------------------------------------------------
+missingness:
+  enabled: true
+  mechanism: "mcar"          # missing completely at random
+  max_fraction_per_column: 0.05
+  columns:
+    students.scholarship_interest: 0.03
+    students.loyalty_score: 0.02
+    marketing_campaigns.campaign_roi: 0.01
+    defi_transactions.collateral_ratio: 0.04
+    defi_transactions.volatility_index: 0.02
+    blockchain_transactions.transaction_fee: 0.01
+
+# ---------------------------------------------------------------------------
+# Noise injection. Standard deviations are in the natural units of each field
+# (log units where the field is log-normal).
+# ---------------------------------------------------------------------------
+noise:
+  engagement_score_sd: 0.06
+  loyalty_score_sd: 0.05
+  digital_maturity_score_sd: 0.04
+  transaction_amount_log_sd: 0.35
+  conversion_probability_jitter: 0.03
+  defi_risk_score_sd: 0.07
+
+# ---------------------------------------------------------------------------
+# Class imbalance targets for classification experiments.
+# ---------------------------------------------------------------------------
+class_imbalance:
+  admission_conversion_positive_rate: 0.12
+  retention_positive_rate: 0.78
+  defi_high_risk_rate: 0.08
+  blockchain_anomaly_rate: 0.02
+
+# ---------------------------------------------------------------------------
+# Controlled anomalies. Each anomaly type is injected at the stated share of
+# the anomaly budget so that anomaly subtypes are represented.
+# ---------------------------------------------------------------------------
+anomalies:
+  blockchain:
+    rate: 0.02
+    types:
+      amount_spike: 0.40
+      rapid_succession: 0.25
+      duplicate_hash: 0.15
+      fee_outlier: 0.20
+  defi:
+    rate: 0.05
+    types:
+      collateral_breach: 0.35
+      liquidation_cascade: 0.25
+      wash_pattern: 0.20
+      oracle_deviation: 0.20
+
+# ---------------------------------------------------------------------------
+# Outlier generation for continuous fields.
+# ---------------------------------------------------------------------------
+outliers:
+  rate: 0.01
+  multiplier_range: [3.0, 8.0]
+
+# ---------------------------------------------------------------------------
+# Distribution shift. A fraction of universities receives shifted behavioural
+# parameters. Used by E8 robustness analysis and never applied during the
+# primary training run.
+# ---------------------------------------------------------------------------
+distribution_shift:
+  enabled: true
+  shift_fraction: 0.15
+  magnitude: 0.25
+  affected_datasets:
+    - students
+    - marketing_campaigns
+    - defi_transactions
+
+# ---------------------------------------------------------------------------
+# Referential-integrity policy enforced by the orchestrator and validator.
+# ---------------------------------------------------------------------------
+referential_integrity:
+  enforce_foreign_keys: true
+  orphan_policy: "fail"      # one of: fail, drop, report
+  cascade_delete: false
+
+# ---------------------------------------------------------------------------
+# Dataset C grain: campaign x channel x day. Documented in data_dictionary.md.
+# ---------------------------------------------------------------------------
+marketing:
+  grain: "campaign_channel_day"
+  channels:
+    - "email"
+    - "social_media"
+    - "search"
+    - "display"
+    - "webinar"
+    - "referral"
+  campaign_types:
+    - "awareness"
+    - "lead_generation"
+    - "admission_conversion"
+    - "retention"
+  budget_scale: 1000.0
+
+# ---------------------------------------------------------------------------
+# Blockchain simulation parameters.
+# genesis_previous_hash is a plain 64-character string of zeros (the
+# conventional genesis sentinel). It is documented here for reference; the
+# blockchain generator uses a hardcoded Python constant of the same value,
+# so this field is not read at generation time.
+# ---------------------------------------------------------------------------
+blockchain:
+  transactions_per_block_mean: 250
+  transactions_per_block_sd: 60
+  genesis_previous_hash: "0000000000000000000000000000000000000000000000000000000000000000"
+  transaction_types:
+    - "tuition_payment"
+    - "token_issuance"
+    - "token_redemption"
+    - "scholarship_disbursement"
+    - "fee_refund"
+    - "loyalty_reward"
+  fee_range: [0.0001, 0.005]
+
+# ---------------------------------------------------------------------------
+# Tokenomics simulation parameters.
+# ---------------------------------------------------------------------------
+tokenomics:
+  initial_supply_per_university: 1000000
+  reward_rate_range: [0.01, 0.10]
+  redemption_rate_range: [0.05, 0.40]
+  referral_bonus_range: [10, 100]
+  transaction_types:
+    - "issuance"
+    - "reward_allocation"
+    - "redemption"
+    - "referral_reward"
+    - "loyalty_participation"
+
+# ---------------------------------------------------------------------------
+# DeFi simulation parameters. These are simulated mechanisms only.
+# ---------------------------------------------------------------------------
+defi:
+  collateral_ratio_range: [1.05, 3.00]
+  liquidity_score_range: [0.0, 1.0]
+  volatility_index_range: [0.0, 1.0]
+  lending_activity_range: [0.0, 1.0]
+  smart_contract_risk_range: [0.0, 1.0]
+  repayment_status_values: ["repaid", "outstanding", "defaulted"]
