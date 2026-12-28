@@ -1,0 +1,30 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 3,
+      "name": "E3_blockchain",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261209_174107_5b81bf",
+      "result": {
+        "comparison_files": {
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261209_174107_5b81bf\\comparison_primary.csv"
+        },
+        "experiment": "E3",
+        "models_saved": 2,
+        "n_fold_rows": 25,
+        "n_models": 5,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261209_174107_5b81bf"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_174107_5b81bf",
+  "selected": [
+    3
+  ],
+  "timestamp_utc": "2026-12-09T17:41:28.207833+00:00"
+}

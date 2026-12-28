@@ -1,0 +1,48 @@
+{
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "707c1b41e2a33c9b1cac014391e5aa5dc11d07f12c7345a3938a52f59d44f2cc",
+  "dataset": "students",
+  "experiment": "E1",
+  "feature_names": [
+    "academic_program",
+    "study_year",
+    "admission_channel",
+    "website_visits",
+    "campaign_interactions",
+    "application_completion",
+    "scholarship_interest"
+  ],
+  "leakage_report": {
+    "dataset": "students",
+    "hard_failures": [],
+    "n_features": 7,
+    "n_hard_failures": 0,
+    "n_soft_warnings": 0,
+    "passed": true,
+    "soft_warnings": [],
+    "target": "engagement_score"
+  },
+  "models": [
+    "linear_regression",
+    "random_forest_regressor",
+    "gradient_boosting_regressor",
+    "xgboost_regressor"
+  ],
+  "n_features": 7,
+  "n_fold_rows": 24,
+  "n_models_saved": 8,
+  "n_rows_used": 5000,
+  "secondary_binarization_threshold": 0.6,
+  "seeds": [
+    42
+  ],
+  "splits": [
+    "primary",
+    "generalization"
+  ],
+  "target": "engagement_score",
+  "task": "regression",
+  "timestamp_utc": "2026-12-27T16:21:56.259921+00:00",
+  "seed": 42,
+  "profile": null
+}

@@ -1,0 +1,21 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "error": "Cannot classify column 'academic_program' with dtype 'str'.",
+      "id": 1,
+      "name": "E1_engagement",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261209_173435_c9615a",
+      "status": "failed"
+    }
+  ],
+  "n_failed": 1,
+  "n_succeeded": 0,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_173435_c9615a",
+  "selected": [
+    1
+  ],
+  "timestamp_utc": "2026-12-09T17:34:35.469580+00:00"
+}

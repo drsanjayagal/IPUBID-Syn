@@ -1,0 +1,223 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 1,
+      "name": "E1_engagement",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "experiment": "E1",
+        "models_saved": 8,
+        "n_fold_rows": 24,
+        "n_models": 4,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261227_164214_83a6c2",
+        "splits": [
+          "primary",
+          "generalization"
+        ]
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 2,
+      "name": "E2_marketing",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "experiment": "E2",
+        "models_saved": 14,
+        "n_fold_rows": 56,
+        "n_models": 7,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261227_164214_83a6c2",
+        "splits": [
+          "primary",
+          "secondary"
+        ]
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 3,
+      "name": "E3_blockchain",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "comparison_files": {
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_primary.csv"
+        },
+        "experiment": "E3",
+        "models_saved": 2,
+        "n_fold_rows": 25,
+        "n_models": 5,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 4,
+      "name": "E4_tokenomics",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "association": {
+          "chi2_dof": 1,
+          "chi2_pvalue": 1.0133137629696278e-11,
+          "chi2_stat": 46.30256194345351,
+          "n_participants": 2186,
+          "n_students": 5000,
+          "note": "Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.",
+          "retention_rate_non_participants": 0.6346837242359631,
+          "retention_rate_participants": 0.7259835315645013,
+          "spearman_pvalue": 7.641475684409581e-13,
+          "spearman_rho": 0.10112821350840029
+        },
+        "comparison_files": {
+          "generalization": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_generalization.csv",
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_primary.csv"
+        },
+        "experiment": "E4",
+        "n_fold_rows": 18,
+        "n_models": 3,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 5,
+      "name": "E5_defi",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "comparison_files": {
+          "generalization": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_generalization.csv",
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_primary.csv"
+        },
+        "experiment": "E5",
+        "models_saved": 10,
+        "n_detector_rows": 18,
+        "n_fold_rows": 36,
+        "n_models": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 6,
+      "name": "E6_explainability",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E6_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "experiment": "E6",
+        "modules_available": {
+          "explanation_report": true,
+          "partial_dependence": true,
+          "permutation_importance": true,
+          "shap_analysis": true
+        },
+        "n_models_attempted": 6,
+        "n_models_success": 6,
+        "n_pdp_ran": 6,
+        "n_shap_ran": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E6_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 7,
+      "name": "E7_integrated_dss",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "comparison_files": {
+          "generalization": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_generalization.csv",
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_lightweight_20261227_164214_83a6c2\\comparison_primary.csv"
+        },
+        "decision_table_path": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_lightweight_20261227_164214_83a6c2\\recommendations.csv",
+        "experiment": "E7",
+        "n_fold_rows": 384,
+        "n_models": 4,
+        "n_variants": 16,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_lightweight_20261227_164214_83a6c2",
+        "rq6_detail": {
+          "best_integrated_rmse": 0.008833097445442337,
+          "best_single_domain_rmse": 0.011830258331382026,
+          "improvement_pct": 25.33470362172181,
+          "integrated_improvement": 0.0029971608859396884
+        },
+        "rq6_supported": true
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 8,
+      "name": "E8_robustness",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E8_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "axes": [
+          "distribution_shift",
+          "noise_injection",
+          "seed_variation",
+          "subsampling"
+        ],
+        "executed_levels": {
+          "distribution_shift": [
+            0.1,
+            0.2,
+            0.3
+          ],
+          "noise_injection": [
+            0.0,
+            0.05,
+            0.1,
+            0.2
+          ],
+          "seed_variation": [
+            42.0,
+            43.0,
+            44.0,
+            45.0,
+            46.0,
+            47.0,
+            48.0,
+            49.0,
+            50.0
+          ],
+          "subsampling": [
+            0.25,
+            0.5,
+            0.75,
+            1.0
+          ]
+        },
+        "experiment": "E8",
+        "n_rows": 100,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E8_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    },
+    {
+      "id": 9,
+      "name": "E9_ablation",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E9_run_experiments_lightweight_20261227_164214_83a6c2",
+      "result": {
+        "experiment": "E9",
+        "fallback_used": true,
+        "n_rows": 30,
+        "n_targets": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E9_run_experiments_lightweight_20261227_164214_83a6c2"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 9,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261227_164214_83a6c2",
+  "selected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "timestamp_utc": "2026-12-27T16:48:13.238038+00:00"
+}

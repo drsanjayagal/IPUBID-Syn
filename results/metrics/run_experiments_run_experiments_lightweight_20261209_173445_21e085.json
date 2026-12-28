@@ -1,0 +1,21 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "error": "Cannot classify column 'transaction_type' with dtype 'str'.",
+      "id": 3,
+      "name": "E3_blockchain",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E3_run_experiments_lightweight_20261209_173445_21e085",
+      "status": "failed"
+    }
+  ],
+  "n_failed": 1,
+  "n_succeeded": 0,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_173445_21e085",
+  "selected": [
+    3
+  ],
+  "timestamp_utc": "2026-12-09T17:34:47.109086+00:00"
+}

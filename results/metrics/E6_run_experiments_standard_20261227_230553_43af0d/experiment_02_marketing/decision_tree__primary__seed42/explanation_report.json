@@ -1,0 +1,567 @@
+{
+  "dataset": "marketing_campaigns",
+  "estimator_name": "DecisionTreeClassifier",
+  "generated_at": "2026-12-28T01:54:42.242514+00:00",
+  "metadata": {
+    "feature_names": [
+      "numeric__campaign_budget",
+      "numeric__impressions",
+      "numeric__clicks",
+      "categorical__campaign_type_admission_conversion",
+      "categorical__campaign_type_awareness",
+      "categorical__campaign_type_lead_generation",
+      "categorical__campaign_type_retention",
+      "categorical__marketing_channel_display",
+      "categorical__marketing_channel_email",
+      "categorical__marketing_channel_referral",
+      "categorical__marketing_channel_search",
+      "categorical__marketing_channel_social_media",
+      "categorical__marketing_channel_webinar"
+    ],
+    "n_features": 13,
+    "n_pdp_rows": 20,
+    "n_permutation_rows": 5,
+    "n_shap_explained": 13,
+    "seed": 44,
+    "skipped": [],
+    "source_model_path": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261227_162305_fbeb53\\models\\decision_tree__primary__seed42.joblib"
+  },
+  "partial_dependence": [
+    {
+      "feature": "numeric__impressions",
+      "grid_value": -0.5101947487654475,
+      "pdp_value": 0.1657084058115865
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": -0.38763737786569236,
+      "pdp_value": 0.1657084058115865
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": -0.26508000696593725,
+      "pdp_value": 0.23043035490748542
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": -0.14252263606618215,
+      "pdp_value": 0.17819960173270435
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": -0.01996526516642705,
+      "pdp_value": 0.17211863579566386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.10259210573332811,
+      "pdp_value": 0.1721515510674144
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.22514947663308316,
+      "pdp_value": 0.17212759009617287
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.3477068475328382,
+      "pdp_value": 0.17212759009617287
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.47026421843259336,
+      "pdp_value": 0.18355982133949758
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.5928215893323485,
+      "pdp_value": 0.19048144819656687
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.7153789602321037,
+      "pdp_value": 0.13119297834258614
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.8379363311318586,
+      "pdp_value": 0.13119297834258614
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 0.9604937020316138,
+      "pdp_value": 0.13119297834258614
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.083051072931369,
+      "pdp_value": 0.13119297834258614
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.2056084438311239,
+      "pdp_value": 0.1312110204865386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.328165814730879,
+      "pdp_value": 0.1312110204865386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.4507231856306342,
+      "pdp_value": 0.1312110204865386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.5732805565303891,
+      "pdp_value": 0.1312110204865386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.6958379274301445,
+      "pdp_value": 0.1312110204865386
+    },
+    {
+      "feature": "numeric__impressions",
+      "grid_value": 1.8183952983298994,
+      "pdp_value": 0.1312110204865386
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "impressions",
+      "mean_importance": 0.5129587164207,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.017634421122389183,
+      "task": "classification"
+    },
+    {
+      "feature": "clicks",
+      "mean_importance": 0.18762642781663566,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.008080901356300798,
+      "task": "classification"
+    },
+    {
+      "feature": "marketing_channel",
+      "mean_importance": 0.007785868838553344,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.003622718251805222,
+      "task": "classification"
+    },
+    {
+      "feature": "campaign_budget",
+      "mean_importance": -0.0004054316337313457,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.007313356177655762,
+      "task": "classification"
+    },
+    {
+      "feature": "campaign_type",
+      "mean_importance": -0.0007777961483994789,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0021636712047591804,
+      "task": "classification"
+    }
+  ],
+  "shap_local_examples": {
+    "21239": [
+      {
+        "abs_shap": 0.10593298494815827,
+        "direction": "decreases",
+        "feature": "numeric__impressions",
+        "shap_value": -0.10593298494815827
+      },
+      {
+        "abs_shap": 0.022033094614744186,
+        "direction": "increases",
+        "feature": "numeric__clicks",
+        "shap_value": 0.022033094614744186
+      },
+      {
+        "abs_shap": 0.021752426810562612,
+        "direction": "decreases",
+        "feature": "numeric__campaign_budget",
+        "shap_value": -0.021752426810562612
+      },
+      {
+        "abs_shap": 0.012684207856655121,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_lead_generation",
+        "shap_value": -0.012684207856655121
+      },
+      {
+        "abs_shap": 0.004414162039756775,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_referral",
+        "shap_value": 0.004414162039756775
+      },
+      {
+        "abs_shap": 0.0033420209586620332,
+        "direction": "increases",
+        "feature": "categorical__campaign_type_awareness",
+        "shap_value": 0.0033420209586620332
+      },
+      {
+        "abs_shap": 0.0015457531437277794,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_email",
+        "shap_value": 0.0015457531437277794
+      },
+      {
+        "abs_shap": 0.0009253136813640594,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_display",
+        "shap_value": -0.0009253136813640594
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_admission_conversion",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_retention",
+        "shap_value": 0.0
+      }
+    ],
+    "21965": [
+      {
+        "abs_shap": 0.1291327853500843,
+        "direction": "increases",
+        "feature": "numeric__impressions",
+        "shap_value": 0.1291327853500843
+      },
+      {
+        "abs_shap": 0.1011725540459156,
+        "direction": "increases",
+        "feature": "numeric__clicks",
+        "shap_value": 0.1011725540459156
+      },
+      {
+        "abs_shap": 0.03221501816064119,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_email",
+        "shap_value": 0.03221501816064119
+      },
+      {
+        "abs_shap": 0.02346665654331446,
+        "direction": "decreases",
+        "feature": "numeric__campaign_budget",
+        "shap_value": -0.02346665654331446
+      },
+      {
+        "abs_shap": 0.012684207856655121,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_lead_generation",
+        "shap_value": -0.012684207856655121
+      },
+      {
+        "abs_shap": 0.01150365948677063,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_referral",
+        "shap_value": -0.01150365948677063
+      },
+      {
+        "abs_shap": 0.0009253136813640594,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_display",
+        "shap_value": -0.0009253136813640594
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_admission_conversion",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_awareness",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_retention",
+        "shap_value": 0.0
+      }
+    ],
+    "28611": [
+      {
+        "abs_shap": 0.13060696717351675,
+        "direction": "decreases",
+        "feature": "numeric__clicks",
+        "shap_value": -0.13060696717351675
+      },
+      {
+        "abs_shap": 0.1166643100231886,
+        "direction": "decreases",
+        "feature": "numeric__impressions",
+        "shap_value": -0.1166643100231886
+      },
+      {
+        "abs_shap": 0.016025557704269885,
+        "direction": "decreases",
+        "feature": "numeric__campaign_budget",
+        "shap_value": -0.016025557704269885
+      },
+      {
+        "abs_shap": 0.008423354625701904,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_lead_generation",
+        "shap_value": -0.008423354625701904
+      },
+      {
+        "abs_shap": 0.004030250906944275,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_referral",
+        "shap_value": 0.004030250906944275
+      },
+      {
+        "abs_shap": 0.0017243023961782456,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_email",
+        "shap_value": 0.0017243023961782456
+      },
+      {
+        "abs_shap": 0.0009253136813640594,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_display",
+        "shap_value": -0.0009253136813640594
+      },
+      {
+        "abs_shap": 0.0005028289556503296,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_webinar",
+        "shap_value": -0.0005028289556503296
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_admission_conversion",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_awareness",
+        "shap_value": 0.0
+      }
+    ],
+    "35429": [
+      {
+        "abs_shap": 0.2204124653339386,
+        "direction": "decreases",
+        "feature": "numeric__impressions",
+        "shap_value": -0.2204124653339386
+      },
+      {
+        "abs_shap": 0.09037396103143693,
+        "direction": "increases",
+        "feature": "numeric__clicks",
+        "shap_value": 0.09037396103143693
+      },
+      {
+        "abs_shap": 0.009921585880219937,
+        "direction": "increases",
+        "feature": "categorical__campaign_type_lead_generation",
+        "shap_value": 0.009921585880219937
+      },
+      {
+        "abs_shap": 0.005075448611751199,
+        "direction": "increases",
+        "feature": "numeric__campaign_budget",
+        "shap_value": 0.005075448611751199
+      },
+      {
+        "abs_shap": 0.0032094958424568176,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_referral",
+        "shap_value": 0.0032094958424568176
+      },
+      {
+        "abs_shap": 0.003105820342898369,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_email",
+        "shap_value": 0.003105820342898369
+      },
+      {
+        "abs_shap": 0.0012337516248226166,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_display",
+        "shap_value": -0.0012337516248226166
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_admission_conversion",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_awareness",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_retention",
+        "shap_value": 0.0
+      }
+    ],
+    "79255": [
+      {
+        "abs_shap": 0.1873479975014925,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_email",
+        "shap_value": -0.1873479975014925
+      },
+      {
+        "abs_shap": 0.04960245002061128,
+        "direction": "decreases",
+        "feature": "numeric__clicks",
+        "shap_value": -0.04960245002061128
+      },
+      {
+        "abs_shap": 0.027027665972709655,
+        "direction": "decreases",
+        "feature": "numeric__impressions",
+        "shap_value": -0.027027665972709655
+      },
+      {
+        "abs_shap": 0.005414180010557174,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_lead_generation",
+        "shap_value": -0.005414180010557174
+      },
+      {
+        "abs_shap": 0.003531382828950882,
+        "direction": "increases",
+        "feature": "categorical__marketing_channel_referral",
+        "shap_value": 0.003531382828950882
+      },
+      {
+        "abs_shap": 0.0009253136813640594,
+        "direction": "decreases",
+        "feature": "categorical__marketing_channel_display",
+        "shap_value": -0.0009253136813640594
+      },
+      {
+        "abs_shap": 0.0006075496785342693,
+        "direction": "decreases",
+        "feature": "numeric__campaign_budget",
+        "shap_value": -0.0006075496785342693
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_admission_conversion",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_awareness",
+        "shap_value": 0.0
+      },
+      {
+        "abs_shap": 0.0,
+        "direction": "decreases",
+        "feature": "categorical__campaign_type_retention",
+        "shap_value": 0.0
+      }
+    ]
+  },
+  "shap_summary": [
+    {
+      "feature": "numeric__impressions",
+      "mean_abs_shap": 0.18043720501009375,
+      "mean_shap": -0.05141069896090777,
+      "std_shap": 0.20964272915686857
+    },
+    {
+      "feature": "numeric__clicks",
+      "mean_abs_shap": 0.11297080023139713,
+      "mean_shap": 0.029453719290345907,
+      "std_shap": 0.13287511503521307
+    },
+    {
+      "feature": "numeric__campaign_budget",
+      "mean_abs_shap": 0.02378375848243013,
+      "mean_shap": 0.00042129590725526275,
+      "std_shap": 0.04086494795839766
+    },
+    {
+      "feature": "categorical__campaign_type_lead_generation",
+      "mean_abs_shap": 0.013074640356935561,
+      "mean_shap": -0.0050995406424626695,
+      "std_shap": 0.015883326930389123
+    },
+    {
+      "feature": "categorical__marketing_channel_email",
+      "mean_abs_shap": 0.01063738783430308,
+      "mean_shap": -0.002986874690465629,
+      "std_shap": 0.026631137254911192
+    },
+    {
+      "feature": "categorical__marketing_channel_referral",
+      "mean_abs_shap": 0.005698626234382391,
+      "mean_shap": 0.003299345444887876,
+      "std_shap": 0.007909120656272885
+    },
+    {
+      "feature": "categorical__campaign_type_awareness",
+      "mean_abs_shap": 0.00447491918168962,
+      "mean_shap": 8.534110151231286e-05,
+      "std_shap": 0.012308162589519972
+    },
+    {
+      "feature": "categorical__marketing_channel_display",
+      "mean_abs_shap": 0.003029477048665285,
+      "mean_shap": 0.0007340822070837022,
+      "std_shap": 0.008757230314399917
+    },
+    {
+      "feature": "categorical__marketing_channel_webinar",
+      "mean_abs_shap": 0.00029903485178947445,
+      "mean_shap": 6.095692217350007e-05,
+      "std_shap": 0.0010532792902976566
+    },
+    {
+      "feature": "categorical__campaign_type_admission_conversion",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0
+    },
+    {
+      "feature": "categorical__campaign_type_retention",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0
+    },
+    {
+      "feature": "categorical__marketing_channel_search",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0
+    },
+    {
+      "feature": "categorical__marketing_channel_social_media",
+      "mean_abs_shap": 0.0,
+      "mean_shap": 0.0,
+      "std_shap": 0.0
+    }
+  ],
+  "target": "converted",
+  "task": "classification"
+}

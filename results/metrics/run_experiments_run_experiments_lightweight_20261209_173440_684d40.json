@@ -1,0 +1,21 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "error": "Cannot classify column 'campaign_type' with dtype 'str'.",
+      "id": 2,
+      "name": "E2_marketing",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261209_173440_684d40",
+      "status": "failed"
+    }
+  ],
+  "n_failed": 1,
+  "n_succeeded": 0,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_173440_684d40",
+  "selected": [
+    2
+  ],
+  "timestamp_utc": "2026-12-09T17:34:40.502255+00:00"
+}

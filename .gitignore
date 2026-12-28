@@ -1,5 +1,5 @@
-# ---------------------------------------------------------------------------
-# IPUBID-Syn — generated artifacts are never committed
+﻿# ---------------------------------------------------------------------------
+# IPUBID-Syn â€” generated artifacts are never committed
 # ---------------------------------------------------------------------------
 
 # Generated datasets (all profiles)
@@ -19,13 +19,11 @@ models/metadata/*
 !models/metadata/.gitkeep
 
 # Results
-results/metrics/*
 results/statistical_tests/*
 results/model_comparison/*
 results/figures/*
 results/tables/*
 results/logs/*
-!results/metrics/.gitkeep
 !results/statistical_tests/.gitkeep
 !results/model_comparison/.gitkeep
 !results/figures/.gitkeep
@@ -92,3 +90,9 @@ data/synthetic/*_seed*/
 results/metrics/_archive/
 data/synthetic/lightweight/
 data/synthetic/standard/
+
+# Exclude only models/archives/joblibs, NOT the CSVs
+results/metrics/**/models/
+results/metrics/_archive/
+results/metrics/**/*.joblib
+results/metrics/**/*.pkl

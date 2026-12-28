@@ -1,0 +1,31 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 1,
+      "name": "E1_engagement",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261227_162219_a893a1",
+      "result": {
+        "experiment": "E1",
+        "models_saved": 8,
+        "n_fold_rows": 24,
+        "n_models": 4,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261227_162219_a893a1",
+        "splits": [
+          "primary",
+          "generalization"
+        ]
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261227_162219_a893a1",
+  "selected": [
+    1
+  ],
+  "timestamp_utc": "2026-12-27T16:22:48.124265+00:00"
+}

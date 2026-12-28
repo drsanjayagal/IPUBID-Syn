@@ -1,0 +1,15 @@
+{
+  "association": {
+    "chi2_dof": 1,
+    "chi2_pvalue": 1.728937146199412e-05,
+    "chi2_stat": 18.466758844253437,
+    "n_participants": 2180,
+    "n_students": 5000,
+    "note": "Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.",
+    "retention_rate_non_participants": 0.6418439716312057,
+    "retention_rate_participants": 0.7,
+    "spearman_pvalue": 2.730649007578444e-06,
+    "spearman_rho": 0.06627174863303432
+  },
+  "experiment": "E4"
+}

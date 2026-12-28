@@ -1,0 +1,6 @@
+feature,mean_importance,std_importance,n_repeats,scoring,task
+impressions,0.5006998942827822,0.007411856902811658,5,roc_auc,classification
+clicks,0.19821052387897312,0.009452622794468488,5,roc_auc,classification
+marketing_channel,0.003632196680325084,0.002877610347807329,5,roc_auc,classification
+campaign_budget,0.0025804261098379523,0.01016691058365461,5,roc_auc,classification
+campaign_type,0.00033335648308920887,0.004491790805234785,5,roc_auc,classification

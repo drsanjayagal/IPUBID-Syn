@@ -1,0 +1,54 @@
+{
+  "best_integrated_model": "linear_regression",
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "154ccf47dbc9f9b67c9f6b5be53f6217049efcc33b8c7d3e3f302568e6bed189",
+  "dataset": "institutional_decisions",
+  "decision_table_path": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E7_run_experiments_standard_20261228_045437_b7962f\\recommendations.csv",
+  "experiment": "E7",
+  "models": [
+    "linear_regression",
+    "random_forest_regressor",
+    "gradient_boosting_regressor",
+    "xgboost_regressor"
+  ],
+  "models_saved": 8,
+  "n_fold_rows": 384,
+  "n_rows": 480,
+  "n_variants": 16,
+  "rq6_detail": {
+    "best_integrated_rmse": 0.017618176721423538,
+    "best_single_domain_rmse": 0.019941453426205825,
+    "improvement_pct": 11.650488332656739,
+    "integrated_improvement": 0.002323276704782287
+  },
+  "rq6_supported": true,
+  "seeds": [
+    46
+  ],
+  "splits": [
+    "primary",
+    "generalization"
+  ],
+  "target": "institutional_performance_score",
+  "timestamp_utc": "2026-12-28T07:53:43.501930+00:00",
+  "variant_names": [
+    "single:marketing",
+    "single:engagement",
+    "single:blockchain",
+    "single:tokenomics",
+    "single:defi",
+    "pairwise:marketing+engagement",
+    "pairwise:marketing+blockchain",
+    "pairwise:marketing+tokenomics",
+    "pairwise:marketing+defi",
+    "pairwise:engagement+blockchain",
+    "pairwise:engagement+tokenomics",
+    "pairwise:engagement+defi",
+    "pairwise:blockchain+tokenomics",
+    "pairwise:blockchain+defi",
+    "pairwise:tokenomics+defi",
+    "all_integrated"
+  ],
+  "seed": 46,
+  "profile": null
+}

@@ -1,0 +1,31 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 8,
+      "name": "E8_robustness",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E8_run_experiments_lightweight_20261209_174136_f67967",
+      "result": {
+        "axes": [
+          "distribution_shift",
+          "noise_injection",
+          "seed_variation",
+          "subsampling"
+        ],
+        "experiment": "E8",
+        "n_rows": 85,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E8_run_experiments_lightweight_20261209_174136_f67967"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_174136_f67967",
+  "selected": [
+    8
+  ],
+  "timestamp_utc": "2026-12-09T17:41:37.458658+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 4,
+      "name": "E4_tokenomics",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261209_173452_851767",
+      "result": {
+        "association": {
+          "chi2_dof": 1,
+          "chi2_pvalue": 5.050591317575628e-07,
+          "chi2_stat": 25.244403334861335,
+          "n_participants": 2143,
+          "n_students": 5000,
+          "note": "Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.",
+          "retention_rate_non_participants": 0.6517325866293314,
+          "retention_rate_participants": 0.7190853943070462,
+          "spearman_pvalue": 8.230461986698396e-08,
+          "spearman_rho": 0.07574016135900834
+        },
+        "comparison_files": {
+          "generalization": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261209_173452_851767\\comparison_generalization.csv",
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261209_173452_851767\\comparison_primary.csv"
+        },
+        "experiment": "E4",
+        "n_fold_rows": 12,
+        "n_models": 2,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E4_run_experiments_lightweight_20261209_173452_851767"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_173452_851767",
+  "selected": [
+    4
+  ],
+  "timestamp_utc": "2026-12-09T17:35:00.177697+00:00"
+}

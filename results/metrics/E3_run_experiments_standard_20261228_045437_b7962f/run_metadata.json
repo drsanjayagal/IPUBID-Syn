@@ -1,0 +1,46 @@
+{
+  "anomaly_models": [
+    "isolation_forest",
+    "local_outlier_factor",
+    "one_class_svm"
+  ],
+  "anomaly_rate": 0.02,
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "contamination": 0.02,
+  "data_checksum": "58134950c79fb2ead1e8a2e8eade7edc8af651875a7f76d6c59f0a28e865d8c4",
+  "dataset": "blockchain_transactions",
+  "experiment": "E3",
+  "ledger_preflight": {
+    "chain_expected_breaks": 450,
+    "chain_passed": true,
+    "chain_unexpected_breaks": 0,
+    "issues": [],
+    "n_blocks": 600,
+    "n_issues": 0,
+    "n_transactions": 150000,
+    "passed": true
+  },
+  "limitations": "duplicate_hash anomalies are indistinguishable from normal transactions by their feature values; they are detected only structurally, by hash recomputation, not by ML. E3's per-subtype recall against duplicate_hash is expected to be near zero. This is a documented result, not a failure of the models.",
+  "n_anomalies": 3000,
+  "n_anomaly_types": {
+    "amount_spike": 1200,
+    "duplicate_hash": 450,
+    "fee_outlier": 600,
+    "rapid_succession": 750
+  },
+  "n_rows": 150000,
+  "seeds": [
+    46
+  ],
+  "splits": [
+    "primary"
+  ],
+  "supervised_models": [
+    "random_forest",
+    "xgboost"
+  ],
+  "target": "is_anomaly",
+  "timestamp_utc": "2026-12-28T07:40:45.802835+00:00",
+  "seed": 46,
+  "profile": null
+}

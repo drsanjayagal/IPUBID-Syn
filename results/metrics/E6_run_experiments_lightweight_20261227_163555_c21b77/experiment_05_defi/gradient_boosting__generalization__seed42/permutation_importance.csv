@@ -1,0 +1,11 @@
+feature,mean_importance,std_importance,n_repeats,scoring,task
+volatility_index,0.13721195652173918,0.004725873960241711,5,roc_auc,classification
+liquidity_score,0.08639130434782612,0.01149289675937057,5,roc_auc,classification
+smart_contract_risk,0.03875271739130435,0.007997875833011191,5,roc_auc,classification
+collateral_norm,0.01196739130434792,0.0025029430927827616,5,roc_auc,classification
+log_transaction_amount,0.008812500000000023,0.0006134687662963412,5,roc_auc,classification
+lending_activity,0.008663043478260902,0.001633931937843458,5,roc_auc,classification
+repayment_repaid,0.005910326086956563,0.003189226570081222,5,roc_auc,classification
+collateral_ratio,0.005565217391304422,0.0018019521484680466,5,roc_auc,classification
+repayment_defaulted,0.00036413043478265015,0.0004491840428463542,5,roc_auc,classification
+repayment_outstanding,-0.0001385869565216469,9.887720325362164e-05,5,roc_auc,classification

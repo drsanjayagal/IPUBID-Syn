@@ -1,0 +1,34 @@
+{
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "experiment": "E6",
+  "explained_experiments": [
+    "experiment_01_engagement",
+    "experiment_02_marketing",
+    "experiment_05_defi"
+  ],
+  "missing_models_by_source": {
+    "experiment_01_engagement": 2,
+    "experiment_02_marketing": 2,
+    "experiment_05_defi": 2
+  },
+  "modules_available": {
+    "explanation_report": true,
+    "partial_dependence": true,
+    "permutation_importance": true,
+    "shap_analysis": true
+  },
+  "n_models_attempted": 6,
+  "n_models_skipped": 0,
+  "n_models_success": 6,
+  "n_pdp_ran": 6,
+  "n_shap_ran": 6,
+  "required_predecessors": [
+    "E1",
+    "E2",
+    "E5"
+  ],
+  "shap_acceptance_set": "tree-based and linear estimators only",
+  "timestamp_utc": "2026-12-27T16:52:21.841426+00:00",
+  "seed": 46,
+  "profile": null
+}

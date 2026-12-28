@@ -1,0 +1,108 @@
+{
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "760abf94518c9d628a92a49b639cea279de86f2b5744f93eb732b00fd3d11757",
+  "experiment": "E9",
+  "n_rows": 30,
+  "n_targets": 6,
+  "reference_experiment": "experiment_07_integrated_dss",
+  "resolution": {
+    "fallback_used": true,
+    "requested": [
+      "student_demographics",
+      "academic",
+      "digital_behaviour",
+      "marketing_interaction",
+      "transaction_features",
+      "temporal_features",
+      "liquidity_features",
+      "collateral_features"
+    ],
+    "resolved": [
+      {
+        "features": [
+          "blockchain_trust_score",
+          "fraud_probability"
+        ],
+        "name": "group:domain_blockchain"
+      },
+      {
+        "features": [
+          "financial_risk_score"
+        ],
+        "name": "group:domain_defi"
+      },
+      {
+        "features": [
+          "engagement_index",
+          "retention_probability"
+        ],
+        "name": "group:domain_engagement"
+      },
+      {
+        "features": [
+          "marketing_efficiency",
+          "admission_conversion_probability"
+        ],
+        "name": "group:domain_marketing"
+      },
+      {
+        "features": [
+          "token_adoption_rate"
+        ],
+        "name": "group:domain_tokenomics"
+      }
+    ],
+    "skipped": [
+      {
+        "name": "student_demographics",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "academic",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "digital_behaviour",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "marketing_interaction",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "transaction_features",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "temporal_features",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "liquidity_features",
+        "reason": "not a feature or feature group of the reference dataset"
+      },
+      {
+        "name": "collateral_features",
+        "reason": "not a feature or feature group of the reference dataset"
+      }
+    ]
+  },
+  "seeds": [
+    45
+  ],
+  "split": "primary",
+  "subject_features": [
+    "marketing_efficiency",
+    "engagement_index",
+    "blockchain_trust_score",
+    "token_adoption_rate",
+    "financial_risk_score",
+    "fraud_probability",
+    "admission_conversion_probability",
+    "retention_probability"
+  ],
+  "subject_model": "linear_regression",
+  "timestamp_utc": "2026-12-27T16:48:13.236601+00:00",
+  "seed": 45,
+  "profile": null
+}

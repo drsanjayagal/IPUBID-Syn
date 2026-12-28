@@ -1,0 +1,27 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 9,
+      "name": "E9_ablation",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E9_run_experiments_lightweight_20261209_174141_929360",
+      "result": {
+        "experiment": "E9",
+        "fallback_used": true,
+        "n_rows": 30,
+        "n_targets": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E9_run_experiments_lightweight_20261209_174141_929360"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_174141_929360",
+  "selected": [
+    9
+  ],
+  "timestamp_utc": "2026-12-09T17:41:41.909975+00:00"
+}

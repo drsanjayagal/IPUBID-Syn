@@ -1,0 +1,586 @@
+{
+  "dataset": "defi_transactions",
+  "estimator_name": "GradientBoostingClassifier",
+  "generated_at": "2026-12-28T01:56:58.007409+00:00",
+  "metadata": {
+    "feature_names": [
+      "numeric__log_transaction_amount",
+      "numeric__liquidity_score",
+      "numeric__volatility_index",
+      "numeric__collateral_ratio",
+      "numeric__collateral_norm",
+      "numeric__lending_activity",
+      "numeric__smart_contract_risk",
+      "numeric__repayment_repaid",
+      "numeric__repayment_outstanding",
+      "numeric__repayment_defaulted"
+    ],
+    "n_features": 10,
+    "n_pdp_rows": 20,
+    "n_permutation_rows": 10,
+    "n_shap_explained": 10,
+    "seed": 44,
+    "skipped": [],
+    "source_model_path": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261227_162305_fbeb53\\models\\gradient_boosting__primary__seed42.joblib"
+  },
+  "partial_dependence": [
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -1.530325228804613,
+      "pdp_value": -2.1248064235228052
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -1.3700272857051954,
+      "pdp_value": -2.1871686788095532
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -1.2097293426057776,
+      "pdp_value": -2.5418426695978282
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -1.04943139950636,
+      "pdp_value": -3.2175761063418618
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.8891334564069423,
+      "pdp_value": -3.368437235405032
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.7288355133075246,
+      "pdp_value": -3.368437235405032
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.568537570208107,
+      "pdp_value": -3.487915504062498
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.4082396271086892,
+      "pdp_value": -3.5753477047658753
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.24794168400927163,
+      "pdp_value": -3.6851869435589735
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": -0.08764374090985405,
+      "pdp_value": -4.206335540687634
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.07265420218956375,
+      "pdp_value": -4.255137341735337
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.23295214528898134,
+      "pdp_value": -4.225608258537381
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.3932500883883989,
+      "pdp_value": -4.282558861931038
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.5535480314878165,
+      "pdp_value": -4.401970386368124
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.7138459745872345,
+      "pdp_value": -4.405444428023013
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 0.8741439176866521,
+      "pdp_value": -4.6229463504330965
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 1.0344418607860697,
+      "pdp_value": -4.6229463504330965
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 1.1947398038854873,
+      "pdp_value": -4.6229463504330965
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 1.3550377469849049,
+      "pdp_value": -4.639429635989414
+    },
+    {
+      "feature": "numeric__volatility_index",
+      "grid_value": 1.515335690084323,
+      "pdp_value": -4.797379487811355
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "volatility_index",
+      "mean_importance": 0.16745100319860431,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.006207062185083851,
+      "task": "classification"
+    },
+    {
+      "feature": "liquidity_score",
+      "mean_importance": 0.06856179121837754,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.00598588444717443,
+      "task": "classification"
+    },
+    {
+      "feature": "smart_contract_risk",
+      "mean_importance": 0.054439081128235055,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.005208166151584464,
+      "task": "classification"
+    },
+    {
+      "feature": "collateral_ratio",
+      "mean_importance": 0.011135795289328421,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0014050018378652682,
+      "task": "classification"
+    },
+    {
+      "feature": "lending_activity",
+      "mean_importance": 0.0072555975574295495,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0013728349850650424,
+      "task": "classification"
+    },
+    {
+      "feature": "repayment_repaid",
+      "mean_importance": 0.005973829601628467,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.001477669904008514,
+      "task": "classification"
+    },
+    {
+      "feature": "log_transaction_amount",
+      "mean_importance": 0.005487641756324569,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0005603529251765692,
+      "task": "classification"
+    },
+    {
+      "feature": "collateral_norm",
+      "mean_importance": 0.003961616749055041,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0009530731746839488,
+      "task": "classification"
+    },
+    {
+      "feature": "repayment_outstanding",
+      "mean_importance": 4.187263739465763e-05,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 2.157282581096645e-05,
+      "task": "classification"
+    },
+    {
+      "feature": "repayment_defaulted",
+      "mean_importance": -0.0003093922651932424,
+      "n_repeats": 5,
+      "scoring": "roc_auc",
+      "std_importance": 0.0006993335586200689,
+      "task": "classification"
+    }
+  ],
+  "shap_local_examples": {
+    "19722": [
+      {
+        "abs_shap": 1.0914765953214374,
+        "direction": "decreases",
+        "feature": "numeric__liquidity_score",
+        "shap_value": -1.0914765953214374
+      },
+      {
+        "abs_shap": 0.951295222947374,
+        "direction": "increases",
+        "feature": "numeric__smart_contract_risk",
+        "shap_value": 0.951295222947374
+      },
+      {
+        "abs_shap": 0.6147259495127946,
+        "direction": "increases",
+        "feature": "numeric__volatility_index",
+        "shap_value": 0.6147259495127946
+      },
+      {
+        "abs_shap": 0.41865270285867157,
+        "direction": "decreases",
+        "feature": "numeric__collateral_norm",
+        "shap_value": -0.41865270285867157
+      },
+      {
+        "abs_shap": 0.3917802649026271,
+        "direction": "decreases",
+        "feature": "numeric__collateral_ratio",
+        "shap_value": -0.3917802649026271
+      },
+      {
+        "abs_shap": 0.3882634630659595,
+        "direction": "decreases",
+        "feature": "numeric__lending_activity",
+        "shap_value": -0.3882634630659595
+      },
+      {
+        "abs_shap": 0.22610560363857077,
+        "direction": "increases",
+        "feature": "numeric__repayment_repaid",
+        "shap_value": 0.22610560363857077
+      },
+      {
+        "abs_shap": 0.029595623333007096,
+        "direction": "decreases",
+        "feature": "numeric__repayment_defaulted",
+        "shap_value": -0.029595623333007096
+      },
+      {
+        "abs_shap": 0.00800385353155434,
+        "direction": "decreases",
+        "feature": "numeric__log_transaction_amount",
+        "shap_value": -0.00800385353155434
+      },
+      {
+        "abs_shap": 0.0013114632479846477,
+        "direction": "decreases",
+        "feature": "numeric__repayment_outstanding",
+        "shap_value": -0.0013114632479846477
+      }
+    ],
+    "5273": [
+      {
+        "abs_shap": 0.640229032789357,
+        "direction": "increases",
+        "feature": "numeric__volatility_index",
+        "shap_value": 0.640229032789357
+      },
+      {
+        "abs_shap": 0.6099437443329953,
+        "direction": "decreases",
+        "feature": "numeric__liquidity_score",
+        "shap_value": -0.6099437443329953
+      },
+      {
+        "abs_shap": 0.4756972099514678,
+        "direction": "increases",
+        "feature": "numeric__lending_activity",
+        "shap_value": 0.4756972099514678
+      },
+      {
+        "abs_shap": 0.4314725213567726,
+        "direction": "decreases",
+        "feature": "numeric__smart_contract_risk",
+        "shap_value": -0.4314725213567726
+      },
+      {
+        "abs_shap": 0.302954741877038,
+        "direction": "increases",
+        "feature": "numeric__repayment_repaid",
+        "shap_value": 0.302954741877038
+      },
+      {
+        "abs_shap": 0.03131844934541732,
+        "direction": "increases",
+        "feature": "numeric__repayment_defaulted",
+        "shap_value": 0.03131844934541732
+      },
+      {
+        "abs_shap": 0.02354252726305276,
+        "direction": "increases",
+        "feature": "numeric__collateral_norm",
+        "shap_value": 0.02354252726305276
+      },
+      {
+        "abs_shap": 0.019584169192239643,
+        "direction": "decreases",
+        "feature": "numeric__log_transaction_amount",
+        "shap_value": -0.019584169192239643
+      },
+      {
+        "abs_shap": 0.005980461483122781,
+        "direction": "increases",
+        "feature": "numeric__collateral_ratio",
+        "shap_value": 0.005980461483122781
+      },
+      {
+        "abs_shap": 0.0007316404767334461,
+        "direction": "decreases",
+        "feature": "numeric__repayment_outstanding",
+        "shap_value": -0.0007316404767334461
+      }
+    ],
+    "5468": [
+      {
+        "abs_shap": 0.7232032503047958,
+        "direction": "increases",
+        "feature": "numeric__volatility_index",
+        "shap_value": 0.7232032503047958
+      },
+      {
+        "abs_shap": 0.4708636516937986,
+        "direction": "decreases",
+        "feature": "numeric__lending_activity",
+        "shap_value": -0.4708636516937986
+      },
+      {
+        "abs_shap": 0.442520491713658,
+        "direction": "decreases",
+        "feature": "numeric__smart_contract_risk",
+        "shap_value": -0.442520491713658
+      },
+      {
+        "abs_shap": 0.3606818331335671,
+        "direction": "decreases",
+        "feature": "numeric__liquidity_score",
+        "shap_value": -0.3606818331335671
+      },
+      {
+        "abs_shap": 0.18232366031035782,
+        "direction": "decreases",
+        "feature": "numeric__repayment_repaid",
+        "shap_value": -0.18232366031035782
+      },
+      {
+        "abs_shap": 0.09302699266932905,
+        "direction": "increases",
+        "feature": "numeric__collateral_norm",
+        "shap_value": 0.09302699266932905
+      },
+      {
+        "abs_shap": 0.0612698303651996,
+        "direction": "increases",
+        "feature": "numeric__collateral_ratio",
+        "shap_value": 0.0612698303651996
+      },
+      {
+        "abs_shap": 0.05185303610749543,
+        "direction": "increases",
+        "feature": "numeric__log_transaction_amount",
+        "shap_value": 0.05185303610749543
+      },
+      {
+        "abs_shap": 0.04293384175747633,
+        "direction": "decreases",
+        "feature": "numeric__repayment_defaulted",
+        "shap_value": -0.04293384175747633
+      },
+      {
+        "abs_shap": 6.573129445314408e-05,
+        "direction": "decreases",
+        "feature": "numeric__repayment_outstanding",
+        "shap_value": -6.573129445314408e-05
+      }
+    ],
+    "7113": [
+      {
+        "abs_shap": 2.1898201703093947,
+        "direction": "increases",
+        "feature": "numeric__log_transaction_amount",
+        "shap_value": 2.1898201703093947
+      },
+      {
+        "abs_shap": 2.1316599384811705,
+        "direction": "increases",
+        "feature": "numeric__smart_contract_risk",
+        "shap_value": 2.1316599384811705
+      },
+      {
+        "abs_shap": 1.8937321420223452,
+        "direction": "increases",
+        "feature": "numeric__liquidity_score",
+        "shap_value": 1.8937321420223452
+      },
+      {
+        "abs_shap": 1.4983051147917286,
+        "direction": "decreases",
+        "feature": "numeric__lending_activity",
+        "shap_value": -1.4983051147917286
+      },
+      {
+        "abs_shap": 0.6442378215841018,
+        "direction": "decreases",
+        "feature": "numeric__collateral_ratio",
+        "shap_value": -0.6442378215841018
+      },
+      {
+        "abs_shap": 0.4733100435510278,
+        "direction": "decreases",
+        "feature": "numeric__volatility_index",
+        "shap_value": -0.4733100435510278
+      },
+      {
+        "abs_shap": 0.3739857643493451,
+        "direction": "decreases",
+        "feature": "numeric__collateral_norm",
+        "shap_value": -0.3739857643493451
+      },
+      {
+        "abs_shap": 0.23972093763761224,
+        "direction": "increases",
+        "feature": "numeric__repayment_repaid",
+        "shap_value": 0.23972093763761224
+      },
+      {
+        "abs_shap": 0.06813475749688223,
+        "direction": "decreases",
+        "feature": "numeric__repayment_defaulted",
+        "shap_value": -0.06813475749688223
+      },
+      {
+        "abs_shap": 0.0036432677879929543,
+        "direction": "decreases",
+        "feature": "numeric__repayment_outstanding",
+        "shap_value": -0.0036432677879929543
+      }
+    ],
+    "8815": [
+      {
+        "abs_shap": 2.2747915724362247,
+        "direction": "increases",
+        "feature": "numeric__smart_contract_risk",
+        "shap_value": 2.2747915724362247
+      },
+      {
+        "abs_shap": 0.9966022574016824,
+        "direction": "increases",
+        "feature": "numeric__liquidity_score",
+        "shap_value": 0.9966022574016824
+      },
+      {
+        "abs_shap": 0.5974161882244516,
+        "direction": "increases",
+        "feature": "numeric__lending_activity",
+        "shap_value": 0.5974161882244516
+      },
+      {
+        "abs_shap": 0.3987479556584731,
+        "direction": "increases",
+        "feature": "numeric__repayment_defaulted",
+        "shap_value": 0.3987479556584731
+      },
+      {
+        "abs_shap": 0.39723639714182357,
+        "direction": "decreases",
+        "feature": "numeric__volatility_index",
+        "shap_value": -0.39723639714182357
+      },
+      {
+        "abs_shap": 0.3653302814462222,
+        "direction": "increases",
+        "feature": "numeric__repayment_repaid",
+        "shap_value": 0.3653302814462222
+      },
+      {
+        "abs_shap": 0.15186278541921638,
+        "direction": "increases",
+        "feature": "numeric__collateral_ratio",
+        "shap_value": 0.15186278541921638
+      },
+      {
+        "abs_shap": 0.10898662741761654,
+        "direction": "increases",
+        "feature": "numeric__collateral_norm",
+        "shap_value": 0.10898662741761654
+      },
+      {
+        "abs_shap": 0.10390111291548237,
+        "direction": "decreases",
+        "feature": "numeric__log_transaction_amount",
+        "shap_value": -0.10390111291548237
+      },
+      {
+        "abs_shap": 0.00041745439171791076,
+        "direction": "increases",
+        "feature": "numeric__repayment_outstanding",
+        "shap_value": 0.00041745439171791076
+      }
+    ]
+  },
+  "shap_summary": [
+    {
+      "feature": "numeric__volatility_index",
+      "mean_abs_shap": 1.202960325117386,
+      "mean_shap": 0.51474381842562,
+      "std_shap": 1.6658241632418163
+    },
+    {
+      "feature": "numeric__smart_contract_risk",
+      "mean_abs_shap": 0.8886476253807458,
+      "mean_shap": 0.14515038275377884,
+      "std_shap": 1.1189421398023924
+    },
+    {
+      "feature": "numeric__liquidity_score",
+      "mean_abs_shap": 0.8089606625958339,
+      "mean_shap": 0.3125176988088883,
+      "std_shap": 1.082148027612135
+    },
+    {
+      "feature": "numeric__collateral_ratio",
+      "mean_abs_shap": 0.6346338609617757,
+      "mean_shap": -0.24078666819254577,
+      "std_shap": 0.7981324140188221
+    },
+    {
+      "feature": "numeric__collateral_norm",
+      "mean_abs_shap": 0.4036618643866823,
+      "mean_shap": -0.147979816297497,
+      "std_shap": 0.5081925690474085
+    },
+    {
+      "feature": "numeric__lending_activity",
+      "mean_abs_shap": 0.35917557712342246,
+      "mean_shap": 0.022177823323669146,
+      "std_shap": 0.46820047309406676
+    },
+    {
+      "feature": "numeric__repayment_repaid",
+      "mean_abs_shap": 0.27387991419362373,
+      "mean_shap": 0.011802262057759796,
+      "std_shap": 0.3322352540936441
+    },
+    {
+      "feature": "numeric__log_transaction_amount",
+      "mean_abs_shap": 0.1913764732480282,
+      "mean_shap": 0.055955435288662564,
+      "std_shap": 0.5686683124263318
+    },
+    {
+      "feature": "numeric__repayment_defaulted",
+      "mean_abs_shap": 0.06632867191190017,
+      "mean_shap": 0.0036323288252169735,
+      "std_shap": 0.15326530569942884
+    },
+    {
+      "feature": "numeric__repayment_outstanding",
+      "mean_abs_shap": 0.002517740621324629,
+      "mean_shap": -0.0012658072064630687,
+      "std_shap": 0.005384348352224995
+    }
+  ],
+  "target": "financial_risk_label",
+  "task": "classification"
+}

@@ -1,0 +1,51 @@
+{
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "79ff7c161faf3163faad4e0efa59a7c0cd75133166ac4a89417c85ec3a1de68a",
+  "dataset": "marketing_campaigns",
+  "experiment": "E2",
+  "feature_names": [
+    "campaign_type",
+    "marketing_channel",
+    "campaign_budget",
+    "impressions",
+    "clicks"
+  ],
+  "leakage_report": {
+    "dataset": "marketing_campaigns",
+    "hard_failures": [],
+    "n_features": 5,
+    "n_hard_failures": 0,
+    "n_soft_warnings": 1,
+    "passed": true,
+    "soft_warnings": [
+      "Features 'impressions' and 'clicks' have |correlation|=0.9994 > 0.98."
+    ],
+    "target": "converted"
+  },
+  "models": [
+    "logistic_regression",
+    "decision_tree",
+    "random_forest",
+    "gradient_boosting",
+    "xgboost",
+    "lightgbm",
+    "svm"
+  ],
+  "n_features": 5,
+  "n_fold_rows": 56,
+  "n_models_saved": 14,
+  "n_rows_used": 100000,
+  "overall_positive_rate": 0.15089,
+  "seeds": [
+    43
+  ],
+  "splits": [
+    "primary",
+    "secondary"
+  ],
+  "target": "converted",
+  "task": "classification",
+  "timestamp_utc": "2026-12-27T22:28:38.020986+00:00",
+  "seed": 43,
+  "profile": null
+}

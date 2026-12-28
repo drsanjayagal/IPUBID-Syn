@@ -1,0 +1,32 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 5,
+      "name": "E5_defi",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261211_171017_c4a9c0",
+      "result": {
+        "comparison_files": {
+          "generalization": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261211_171017_c4a9c0\\comparison_generalization.csv",
+          "primary": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261211_171017_c4a9c0\\comparison_primary.csv"
+        },
+        "experiment": "E5",
+        "models_saved": 10,
+        "n_detector_rows": 18,
+        "n_fold_rows": 36,
+        "n_models": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E5_run_experiments_lightweight_20261211_171017_c4a9c0"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261211_171017_c4a9c0",
+  "selected": [
+    5
+  ],
+  "timestamp_utc": "2026-12-11T17:10:54.622946+00:00"
+}

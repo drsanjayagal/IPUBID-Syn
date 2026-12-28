@@ -1,0 +1,62 @@
+{
+  "axes": [
+    "distribution_shift",
+    "noise_injection",
+    "seed_variation",
+    "subsampling"
+  ],
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "70f18ad6af3187e30b428b4e280b74c977ea0de7f47749584b8bc88219ce5f5c",
+  "executed_levels": {
+    "distribution_shift": [
+      0.1,
+      0.2,
+      0.3
+    ],
+    "noise_injection": [
+      0.0,
+      0.05,
+      0.1,
+      0.2
+    ],
+    "seed_variation": [
+      42.0,
+      43.0,
+      44.0,
+      45.0,
+      46.0,
+      47.0,
+      48.0,
+      49.0,
+      50.0
+    ],
+    "subsampling": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ]
+  },
+  "experiment": "E8",
+  "n_rows": 100,
+  "reference_experiment": "experiment_07_integrated_dss",
+  "seeds": [
+    42
+  ],
+  "shift_fraction": 0.15,
+  "split": "primary",
+  "subject_features": [
+    "marketing_efficiency",
+    "engagement_index",
+    "blockchain_trust_score",
+    "token_adoption_rate",
+    "financial_risk_score",
+    "fraud_probability",
+    "admission_conversion_probability",
+    "retention_probability"
+  ],
+  "subject_model": "linear_regression",
+  "timestamp_utc": "2026-12-27T20:13:43.290397+00:00",
+  "seed": 42,
+  "profile": null
+}

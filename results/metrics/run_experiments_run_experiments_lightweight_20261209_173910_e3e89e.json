@@ -1,0 +1,31 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 2,
+      "name": "E2_marketing",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261209_173910_e3e89e",
+      "result": {
+        "experiment": "E2",
+        "models_saved": 14,
+        "n_fold_rows": 56,
+        "n_models": 7,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E2_run_experiments_lightweight_20261209_173910_e3e89e",
+        "splits": [
+          "primary",
+          "secondary"
+        ]
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261209_173910_e3e89e",
+  "selected": [
+    2
+  ],
+  "timestamp_utc": "2026-12-09T17:41:03.342360+00:00"
+}

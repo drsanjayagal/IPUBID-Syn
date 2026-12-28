@@ -1,0 +1,71 @@
+{
+  "association": {
+    "chi2_dof": 1,
+    "chi2_pvalue": 2.913013045583507e-61,
+    "chi2_stat": 272.7097469366038,
+    "n_participants": 21704,
+    "n_students": 50000,
+    "note": "Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.",
+    "retention_rate_non_participants": 0.6480067854113656,
+    "retention_rate_participants": 0.7176557316623664,
+    "spearman_pvalue": 1.3009883582414703e-75,
+    "spearman_rho": 0.08215258336346057
+  },
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "experiment": "E4",
+  "leakage_note": "Target retention_status has empty post-outcome exclusions by schema design (see _POST_OUTCOME_PARENTS). token_participation and loyalty_score are legitimate predictors for this target; that is what RQ3 tests.",
+  "linked_datasets": [
+    "token_transactions",
+    "students"
+  ],
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "xgboost"
+  ],
+  "models_saved": 6,
+  "n_fold_rows": 18,
+  "n_rows": 50000,
+  "n_student_features": 8,
+  "n_token_features": 14,
+  "positive_rate": 0.67824,
+  "reconciliation": {
+    "absolute_error": 0.0,
+    "expected_net": 4148378.546,
+    "n_transactions": 30103,
+    "observed_net": 4148378.546,
+    "passed": true,
+    "tolerance": 0.001,
+    "total_positive": 4371856.871,
+    "total_redemption": 223478.325
+  },
+  "seeds": [
+    46
+  ],
+  "splits": [
+    "primary",
+    "generalization"
+  ],
+  "students_checksum": "58492814944cd93f59a719bb2c599dcf0c090d2dbe495d36e1393e9251330bff",
+  "target": "retention_status",
+  "timestamp_utc": "2026-12-28T07:42:34.506285+00:00",
+  "token_feature_names": [
+    "txn_count",
+    "amount_sum",
+    "amount_mean",
+    "effectiveness_mean",
+    "effectiveness_std",
+    "distinct_channels",
+    "count_issuance",
+    "count_loyalty_participation",
+    "count_redemption",
+    "count_referral_reward",
+    "count_reward_allocation",
+    "rewards_received",
+    "redemptions",
+    "has_referral"
+  ],
+  "tokens_checksum": "f732c0747afe1a0a67f5c90c3b1c02bf1d6c187a3a9033042502767486e21b10",
+  "seed": 46,
+  "profile": null
+}

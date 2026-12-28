@@ -1,0 +1,34 @@
+{
+  "data_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\data\\synthetic\\lightweight",
+  "experiments": [
+    {
+      "id": 6,
+      "name": "E6_explainability",
+      "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E6_run_experiments_lightweight_20261211_010441_440ca5",
+      "result": {
+        "experiment": "E6",
+        "modules_available": {
+          "explanation_report": true,
+          "partial_dependence": true,
+          "permutation_importance": true,
+          "shap_analysis": true
+        },
+        "n_models_attempted": 6,
+        "n_models_success": 6,
+        "n_pdp_ran": 6,
+        "n_shap_ran": 6,
+        "output_dir": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E6_run_experiments_lightweight_20261211_010441_440ca5"
+      },
+      "status": "succeeded"
+    }
+  ],
+  "n_failed": 0,
+  "n_succeeded": 1,
+  "profile": "lightweight",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "run_id": "run_experiments_lightweight_20261211_010441_440ca5",
+  "selected": [
+    6
+  ],
+  "timestamp_utc": "2026-12-11T01:05:05.582670+00:00"
+}

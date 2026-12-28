@@ -1,0 +1,44 @@
+{
+  "baseline_note": "rule_based_baseline is rule_based_risk_score thresholded at the (1 - positive_rate) quantile. It appears as a normal row in fold_metrics.csv and comparison_*.csv.",
+  "config_hash": "5b224128f6cb6a66aabe64ef7bfcaa2016d0014cd4c475a8f3ddb188e62fd5c2",
+  "data_checksum": "b2ee5a3a6c956b8a292b89f260efbeb2f8fbfb25b3b1ef1a8c62630639e88d1d",
+  "dataset": "defi_transactions",
+  "detector_rows": 18,
+  "experiment": "E5",
+  "feature_names": [
+    "log_transaction_amount",
+    "liquidity_score",
+    "volatility_index",
+    "collateral_ratio",
+    "collateral_norm",
+    "lending_activity",
+    "smart_contract_risk",
+    "repayment_repaid",
+    "repayment_outstanding",
+    "repayment_defaulted"
+  ],
+  "models": [
+    "logistic_regression",
+    "random_forest",
+    "gradient_boosting",
+    "xgboost",
+    "lightgbm"
+  ],
+  "models_saved": 10,
+  "n_anomalies_audit": 1250,
+  "n_features": 10,
+  "n_fold_rows": 36,
+  "n_rows": 25000,
+  "positive_rate": 0.08,
+  "seeds": [
+    42
+  ],
+  "splits": [
+    "primary",
+    "generalization"
+  ],
+  "target": "financial_risk_label",
+  "timestamp_utc": "2026-12-27T20:06:18.792468+00:00",
+  "seed": 42,
+  "profile": null
+}

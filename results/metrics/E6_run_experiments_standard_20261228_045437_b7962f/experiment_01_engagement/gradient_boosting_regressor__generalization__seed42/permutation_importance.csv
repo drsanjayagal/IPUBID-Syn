@@ -1,0 +1,8 @@
+feature,mean_importance,std_importance,n_repeats,scoring,task
+website_visits,0.1699263271680828,0.0030686394435625462,5,neg_root_mean_squared_error,regression
+campaign_interactions,0.014918993265735809,0.0004781795196111564,5,neg_root_mean_squared_error,regression
+application_completion,0.00019722107920794318,0.00019255982794110353,5,neg_root_mean_squared_error,regression
+scholarship_interest,3.6499868146712414e-05,9.180821820836225e-05,5,neg_root_mean_squared_error,regression
+academic_program,1.3151617537218718e-05,0.0002183711242091551,5,neg_root_mean_squared_error,regression
+admission_channel,-7.197319780493095e-05,6.794179458370278e-05,5,neg_root_mean_squared_error,regression
+study_year,-8.633910485583985e-05,6.853061053991127e-05,5,neg_root_mean_squared_error,regression

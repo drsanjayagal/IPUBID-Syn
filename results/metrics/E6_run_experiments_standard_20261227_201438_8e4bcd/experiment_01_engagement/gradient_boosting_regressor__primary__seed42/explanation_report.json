@@ -1,0 +1,605 @@
+{
+  "dataset": "students",
+  "estimator_name": "GradientBoostingRegressor",
+  "generated_at": "2026-12-27T22:57:25.875350+00:00",
+  "metadata": {
+    "feature_names": [
+      "numeric__study_year",
+      "numeric__website_visits",
+      "numeric__campaign_interactions",
+      "numeric__application_completion",
+      "categorical__academic_program_BA",
+      "categorical__academic_program_BBA",
+      "categorical__academic_program_BCom",
+      "categorical__academic_program_BPharm",
+      "categorical__academic_program_BSc",
+      "categorical__academic_program_BTech",
+      "categorical__academic_program_LLB",
+      "categorical__academic_program_MA",
+      "categorical__academic_program_MBA",
+      "categorical__academic_program_MCom",
+      "categorical__academic_program_MSc",
+      "categorical__academic_program_MTech",
+      "categorical__admission_channel_NRI",
+      "categorical__admission_channel_lateral_entry",
+      "categorical__admission_channel_management_quota",
+      "categorical__admission_channel_merit",
+      "categorical__admission_channel_sports_quota",
+      "categorical__scholarship_interest_False",
+      "categorical__scholarship_interest_True"
+    ],
+    "n_features": 23,
+    "n_pdp_rows": 20,
+    "n_permutation_rows": 7,
+    "n_shap_explained": 15,
+    "seed": 43,
+    "skipped": [],
+    "source_model_path": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics\\E1_run_experiments_lightweight_20261227_162127_af0a37\\models\\gradient_boosting_regressor__primary__seed42.joblib"
+  },
+  "partial_dependence": [
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -1.5619823409030595,
+      "pdp_value": -0.007119225589351806
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -1.3889024980648472,
+      "pdp_value": 3.488864954767634e-05
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -1.215822655226635,
+      "pdp_value": -0.0055501080222671575
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -1.0427428123884228,
+      "pdp_value": 0.0023129919316342215
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.8696629695502104,
+      "pdp_value": -0.00024463437854854925
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.6965831267119981,
+      "pdp_value": 0.007253201192143209
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.5235032838737859,
+      "pdp_value": 0.000502699714793535
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.35042344103557355,
+      "pdp_value": 0.008066347285600487
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.17734359819736123,
+      "pdp_value": 0.0070616147227695715
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": -0.004263755359148913,
+      "pdp_value": 0.012866589766453034
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 0.1688160874790634,
+      "pdp_value": 0.012682257593383251
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 0.3418959303172757,
+      "pdp_value": 0.019454338054345675
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 0.5149757731554878,
+      "pdp_value": 0.024592601227401867
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 0.6880556159937004,
+      "pdp_value": 0.032738708622847335
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 0.8611354588319124,
+      "pdp_value": 0.026546099246053494
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 1.034215301670125,
+      "pdp_value": 0.03478953593627161
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 1.207295144508337,
+      "pdp_value": 0.027587491367119465
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 1.3803749873465492,
+      "pdp_value": 0.035801664019263546
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 1.5534548301847617,
+      "pdp_value": 0.02939904506241251
+    },
+    {
+      "feature": "numeric__website_visits",
+      "grid_value": 1.7265346730229736,
+      "pdp_value": 0.040086688336849766
+    }
+  ],
+  "permutation_importance": [
+    {
+      "feature": "website_visits",
+      "mean_importance": 0.1723730801920696,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.005588509218027953,
+      "task": "regression"
+    },
+    {
+      "feature": "campaign_interactions",
+      "mean_importance": 0.014494565948430868,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.0010909083642022086,
+      "task": "regression"
+    },
+    {
+      "feature": "application_completion",
+      "mean_importance": 0.0003886797749807769,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.00020211688840649167,
+      "task": "regression"
+    },
+    {
+      "feature": "study_year",
+      "mean_importance": 0.00021467073656586676,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 6.47255261524551e-05,
+      "task": "regression"
+    },
+    {
+      "feature": "scholarship_interest",
+      "mean_importance": 3.7743054956862474e-05,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.00010919122666665756,
+      "task": "regression"
+    },
+    {
+      "feature": "admission_channel",
+      "mean_importance": -0.00011228502230153925,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.00013705423200267958,
+      "task": "regression"
+    },
+    {
+      "feature": "academic_program",
+      "mean_importance": -0.00012062851922441665,
+      "n_repeats": 5,
+      "scoring": "neg_root_mean_squared_error",
+      "std_importance": 0.0001929910860310396,
+      "task": "regression"
+    }
+  ],
+  "shap_local_examples": {
+    "16518": [
+      {
+        "abs_shap": 0.08020170105593025,
+        "direction": "decreases",
+        "feature": "numeric__website_visits",
+        "shap_value": -0.08020170105593025
+      },
+      {
+        "abs_shap": 0.029254597099179592,
+        "direction": "decreases",
+        "feature": "numeric__campaign_interactions",
+        "shap_value": -0.029254597099179592
+      },
+      {
+        "abs_shap": 0.0028147819299192633,
+        "direction": "increases",
+        "feature": "numeric__application_completion",
+        "shap_value": 0.0028147819299192633
+      },
+      {
+        "abs_shap": 0.0009699770643601369,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_sports_quota",
+        "shap_value": 0.0009699770643601369
+      },
+      {
+        "abs_shap": 0.0006846141809000983,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_LLB",
+        "shap_value": -0.0006846141809000983
+      },
+      {
+        "abs_shap": 0.0006252824623697961,
+        "direction": "increases",
+        "feature": "categorical__academic_program_MCom",
+        "shap_value": 0.0006252824623697961
+      },
+      {
+        "abs_shap": 0.0005266591810504906,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_BCom",
+        "shap_value": -0.0005266591810504906
+      },
+      {
+        "abs_shap": 0.0005205980292339518,
+        "direction": "decreases",
+        "feature": "categorical__admission_channel_management_quota",
+        "shap_value": -0.0005205980292339518
+      },
+      {
+        "abs_shap": 0.0004131765923011699,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MSc",
+        "shap_value": -0.0004131765923011699
+      },
+      {
+        "abs_shap": 0.0003183168077157461,
+        "direction": "increases",
+        "feature": "categorical__academic_program_BPharm",
+        "shap_value": 0.0003183168077157461
+      }
+    ],
+    "22304": [
+      {
+        "abs_shap": 0.2724802564139338,
+        "direction": "decreases",
+        "feature": "numeric__website_visits",
+        "shap_value": -0.2724802564139338
+      },
+      {
+        "abs_shap": 0.03302882245033288,
+        "direction": "decreases",
+        "feature": "numeric__campaign_interactions",
+        "shap_value": -0.03302882245033288
+      },
+      {
+        "abs_shap": 0.0027996409638035404,
+        "direction": "decreases",
+        "feature": "numeric__application_completion",
+        "shap_value": -0.0027996409638035404
+      },
+      {
+        "abs_shap": 0.0016438143838604447,
+        "direction": "decreases",
+        "feature": "categorical__admission_channel_merit",
+        "shap_value": -0.0016438143838604447
+      },
+      {
+        "abs_shap": 0.0015868127190879022,
+        "direction": "decreases",
+        "feature": "numeric__study_year",
+        "shap_value": -0.0015868127190879022
+      },
+      {
+        "abs_shap": 0.0009799567945265153,
+        "direction": "increases",
+        "feature": "categorical__academic_program_MCom",
+        "shap_value": 0.0009799567945265153
+      },
+      {
+        "abs_shap": 0.0008713147614980699,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MSc",
+        "shap_value": -0.0008713147614980699
+      },
+      {
+        "abs_shap": 0.0008674130637518828,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_BBA",
+        "shap_value": -0.0008674130637518828
+      },
+      {
+        "abs_shap": 0.0006891907807403185,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_sports_quota",
+        "shap_value": 0.0006891907807403185
+      },
+      {
+        "abs_shap": 0.000500652514729154,
+        "direction": "increases",
+        "feature": "categorical__scholarship_interest_True",
+        "shap_value": 0.000500652514729154
+      }
+    ],
+    "25666": [
+      {
+        "abs_shap": 0.020877839404856786,
+        "direction": "increases",
+        "feature": "numeric__website_visits",
+        "shap_value": 0.020877839404856786
+      },
+      {
+        "abs_shap": 0.017379124398275964,
+        "direction": "decreases",
+        "feature": "numeric__campaign_interactions",
+        "shap_value": -0.017379124398275964
+      },
+      {
+        "abs_shap": 0.002814833155262022,
+        "direction": "decreases",
+        "feature": "numeric__study_year",
+        "shap_value": -0.002814833155262022
+      },
+      {
+        "abs_shap": 0.001605549702562712,
+        "direction": "decreases",
+        "feature": "numeric__application_completion",
+        "shap_value": -0.001605549702562712
+      },
+      {
+        "abs_shap": 0.0010732946174357495,
+        "direction": "decreases",
+        "feature": "categorical__admission_channel_management_quota",
+        "shap_value": -0.0010732946174357495
+      },
+      {
+        "abs_shap": 0.0010382689388643484,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_sports_quota",
+        "shap_value": 0.0010382689388643484
+      },
+      {
+        "abs_shap": 0.0009292185403683106,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MSc",
+        "shap_value": -0.0009292185403683106
+      },
+      {
+        "abs_shap": 0.000825139748831134,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MCom",
+        "shap_value": -0.000825139748831134
+      },
+      {
+        "abs_shap": 0.000538608866972936,
+        "direction": "decreases",
+        "feature": "categorical__admission_channel_merit",
+        "shap_value": -0.000538608866972936
+      },
+      {
+        "abs_shap": 0.0005311522625288489,
+        "direction": "increases",
+        "feature": "categorical__scholarship_interest_True",
+        "shap_value": 0.0005311522625288489
+      }
+    ],
+    "28471": [
+      {
+        "abs_shap": 0.27603882951265407,
+        "direction": "decreases",
+        "feature": "numeric__website_visits",
+        "shap_value": -0.27603882951265407
+      },
+      {
+        "abs_shap": 0.03233490295010597,
+        "direction": "decreases",
+        "feature": "numeric__campaign_interactions",
+        "shap_value": -0.03233490295010597
+      },
+      {
+        "abs_shap": 0.0031937659631148564,
+        "direction": "decreases",
+        "feature": "numeric__study_year",
+        "shap_value": -0.0031937659631148564
+      },
+      {
+        "abs_shap": 0.0022193530139156792,
+        "direction": "increases",
+        "feature": "numeric__application_completion",
+        "shap_value": 0.0022193530139156792
+      },
+      {
+        "abs_shap": 0.0016893558590527391,
+        "direction": "decreases",
+        "feature": "categorical__admission_channel_merit",
+        "shap_value": -0.0016893558590527391
+      },
+      {
+        "abs_shap": 0.0009336857049856917,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_sports_quota",
+        "shap_value": 0.0009336857049856917
+      },
+      {
+        "abs_shap": 0.0007850103360215144,
+        "direction": "increases",
+        "feature": "categorical__academic_program_MCom",
+        "shap_value": 0.0007850103360215144
+      },
+      {
+        "abs_shap": 0.0007766068662749603,
+        "direction": "increases",
+        "feature": "categorical__academic_program_MBA",
+        "shap_value": 0.0007766068662749603
+      },
+      {
+        "abs_shap": 0.0007592567984102061,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MSc",
+        "shap_value": -0.0007592567984102061
+      },
+      {
+        "abs_shap": 0.0004692374409933109,
+        "direction": "increases",
+        "feature": "categorical__scholarship_interest_False",
+        "shap_value": 0.0004692374409933109
+      }
+    ],
+    "41909": [
+      {
+        "abs_shap": 0.08242187576935976,
+        "direction": "increases",
+        "feature": "numeric__website_visits",
+        "shap_value": 0.08242187576935976
+      },
+      {
+        "abs_shap": 0.014542551091008136,
+        "direction": "decreases",
+        "feature": "numeric__campaign_interactions",
+        "shap_value": -0.014542551091008136
+      },
+      {
+        "abs_shap": 0.004408535548773216,
+        "direction": "decreases",
+        "feature": "numeric__application_completion",
+        "shap_value": -0.004408535548773216
+      },
+      {
+        "abs_shap": 0.003104355957293592,
+        "direction": "increases",
+        "feature": "categorical__academic_program_MBA",
+        "shap_value": 0.003104355957293592
+      },
+      {
+        "abs_shap": 0.002145896840829664,
+        "direction": "decreases",
+        "feature": "numeric__study_year",
+        "shap_value": -0.002145896840829664
+      },
+      {
+        "abs_shap": 0.0009816676834088866,
+        "direction": "increases",
+        "feature": "categorical__scholarship_interest_False",
+        "shap_value": 0.0009816676834088866
+      },
+      {
+        "abs_shap": 0.0009015886316774413,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_sports_quota",
+        "shap_value": 0.0009015886316774413
+      },
+      {
+        "abs_shap": 0.0008193437752561294,
+        "direction": "decreases",
+        "feature": "categorical__academic_program_MSc",
+        "shap_value": -0.0008193437752561294
+      },
+      {
+        "abs_shap": 0.0005710447569254029,
+        "direction": "increases",
+        "feature": "categorical__scholarship_interest_True",
+        "shap_value": 0.0005710447569254029
+      },
+      {
+        "abs_shap": 0.0002794846740471257,
+        "direction": "increases",
+        "feature": "categorical__admission_channel_management_quota",
+        "shap_value": 0.0002794846740471257
+      }
+    ]
+  },
+  "shap_summary": [
+    {
+      "feature": "numeric__website_visits",
+      "mean_abs_shap": 0.12379324902745271,
+      "mean_shap": -0.009701901851168128,
+      "std_shap": 0.15257232446425328
+    },
+    {
+      "feature": "numeric__campaign_interactions",
+      "mean_abs_shap": 0.024899911817326776,
+      "mean_shap": 0.0018365758382049764,
+      "std_shap": 0.03025323841199058
+    },
+    {
+      "feature": "numeric__application_completion",
+      "mean_abs_shap": 0.0038311671475113147,
+      "mean_shap": -0.00014221543115845636,
+      "std_shap": 0.004312865018933376
+    },
+    {
+      "feature": "numeric__study_year",
+      "mean_abs_shap": 0.0019663945442475322,
+      "mean_shap": 0.00032801741038615545,
+      "std_shap": 0.0024109684475871196
+    },
+    {
+      "feature": "categorical__admission_channel_management_quota",
+      "mean_abs_shap": 0.0009882886855659763,
+      "mean_shap": 8.98792956449597e-05,
+      "std_shap": 0.0014267719505348352
+    },
+    {
+      "feature": "categorical__academic_program_MCom",
+      "mean_abs_shap": 0.0009341776883010083,
+      "mean_shap": 0.0005466538429709658,
+      "std_shap": 0.0012128375518202063
+    },
+    {
+      "feature": "categorical__admission_channel_sports_quota",
+      "mean_abs_shap": 0.0008401803280269632,
+      "mean_shap": 0.0003885764998964987,
+      "std_shap": 0.0011887198492734204
+    },
+    {
+      "feature": "categorical__academic_program_MSc",
+      "mean_abs_shap": 0.0008028947725508942,
+      "mean_shap": -0.0003765851213305041,
+      "std_shap": 0.001167119196375077
+    },
+    {
+      "feature": "categorical__scholarship_interest_False",
+      "mean_abs_shap": 0.000754759019998437,
+      "mean_shap": -0.00015476065769498744,
+      "std_shap": 0.0010253757393934861
+    },
+    {
+      "feature": "categorical__academic_program_MBA",
+      "mean_abs_shap": 0.0007027502961081154,
+      "mean_shap": 0.00023362696085314384,
+      "std_shap": 0.00162243036159168
+    },
+    {
+      "feature": "categorical__scholarship_interest_True",
+      "mean_abs_shap": 0.0006100405529873114,
+      "mean_shap": -9.720819165454485e-05,
+      "std_shap": 0.0008290373917995544
+    },
+    {
+      "feature": "categorical__admission_channel_merit",
+      "mean_abs_shap": 0.0005159940095149977,
+      "mean_shap": -6.263637927540912e-05,
+      "std_shap": 0.0007001166217542251
+    },
+    {
+      "feature": "categorical__academic_program_BCom",
+      "mean_abs_shap": 0.0004562263357267511,
+      "mean_shap": -6.269234258852523e-05,
+      "std_shap": 0.0010246637428109457
+    },
+    {
+      "feature": "categorical__academic_program_BPharm",
+      "mean_abs_shap": 0.0003457098350144179,
+      "mean_shap": -0.00012273921285134293,
+      "std_shap": 0.0005386608418300425
+    },
+    {
+      "feature": "categorical__academic_program_BSc",
+      "mean_abs_shap": 0.00033231231647750975,
+      "mean_shap": -9.363959150377924e-05,
+      "std_shap": 0.0009416816582681902
+    }
+  ],
+  "target": "engagement_score",
+  "task": "regression"
+}
