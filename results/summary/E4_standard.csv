@@ -1,0 +1,4 @@
+model,n_seeds,seeds,accuracy_mean,accuracy_sd,f1_mean,f1_sd,roc_auc_mean,roc_auc_sd,brier_mean,brier_sd
+logistic_regression,5,"42,43,44,45,46",0.6114,0.0038,0.6740,0.0055,0.6664,0.0036,0.2294,0.0008
+random_forest,5,"42,43,44,45,46",0.6505,0.0053,0.7388,0.0059,0.6583,0.0040,0.2158,0.0016
+xgboost,5,"42,43,44,45,46",0.6825,0.0038,0.7980,0.0031,0.6563,0.0043,0.2049,0.0020

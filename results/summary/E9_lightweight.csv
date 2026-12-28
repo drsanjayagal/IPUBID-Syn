@@ -1,0 +1,7 @@
+ablation,n_seeds,seeds,delta_rmse_mean,delta_rmse_sd
+baseline_all_features,5,"42,43,44,45,46",0.0000,0.0000
+group:domain_blockchain,5,"42,43,44,45,46",0.0009,0.0008
+group:domain_defi,5,"42,43,44,45,46",0.0019,0.0008
+group:domain_engagement,5,"42,43,44,45,46",0.0020,0.0025
+group:domain_marketing,5,"42,43,44,45,46",0.0052,0.0040
+group:domain_tokenomics,5,"42,43,44,45,46",0.0001,0.0002

@@ -1,0 +1,5 @@
+model,n_seeds,seeds,rmse_mean,rmse_sd,mae_mean,mae_sd,r2_mean,r2_sd,spearman_mean,spearman_sd
+gradient_boosting_regressor,5,"42,43,44,45,46",0.0601,0.0004,0.0474,0.0004,0.8942,0.0028,0.9463,0.0023
+linear_regression,5,"42,43,44,45,46",0.0595,0.0005,0.0469,0.0004,0.8964,0.0028,0.9479,0.0021
+random_forest_regressor,5,"42,43,44,45,46",0.0607,0.0005,0.0478,0.0004,0.8921,0.0032,0.9448,0.0023
+xgboost_regressor,5,"42,43,44,45,46",0.0629,0.0008,0.0495,0.0006,0.8842,0.0045,0.9413,0.0033

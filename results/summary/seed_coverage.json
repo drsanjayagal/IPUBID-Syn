@@ -1,0 +1,428 @@
+{
+  "E1_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 7,
+    "output": "results\\summary\\E1_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd",
+      "spearman_mean",
+      "spearman_sd"
+    ]
+  },
+  "E1_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E1_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd",
+      "spearman_mean",
+      "spearman_sd"
+    ]
+  },
+  "E2_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E2_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E2_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E2_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E3_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E3_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "recall_at_k_mean",
+      "recall_at_k_sd"
+    ]
+  },
+  "E3_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E3_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "recall_at_k_mean",
+      "recall_at_k_sd"
+    ]
+  },
+  "E4_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E4_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "accuracy_mean",
+      "accuracy_sd",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E4_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E4_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "accuracy_mean",
+      "accuracy_sd",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E5_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E5_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E5_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E5_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E6_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E6_lightweight.csv",
+    "columns": [
+      "source_experiment",
+      "model_file",
+      "estimator_name",
+      "dataset",
+      "target",
+      "task",
+      "status",
+      "shap_ran",
+      "permutation_ran",
+      "pdp_ran",
+      "report_built",
+      "skipped_reason",
+      "_seed",
+      "_profile",
+      "_folder"
+    ]
+  },
+  "E6_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E6_standard.csv",
+    "columns": [
+      "source_experiment",
+      "model_file",
+      "estimator_name",
+      "dataset",
+      "target",
+      "task",
+      "status",
+      "shap_ran",
+      "permutation_ran",
+      "pdp_ran",
+      "report_built",
+      "skipped_reason",
+      "_seed",
+      "_profile",
+      "_folder"
+    ]
+  },
+  "E7_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E7_lightweight.csv",
+    "columns": [
+      "variant",
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd"
+    ]
+  },
+  "E7_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E7_standard.csv",
+    "columns": [
+      "variant",
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd"
+    ]
+  },
+  "E8_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E8_lightweight.csv",
+    "columns": [
+      "axis",
+      "level",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd"
+    ]
+  },
+  "E8_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E8_standard.csv",
+    "columns": [
+      "axis",
+      "level",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd"
+    ]
+  },
+  "E9_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E9_lightweight.csv",
+    "columns": [
+      "ablation",
+      "n_seeds",
+      "seeds",
+      "delta_rmse_mean",
+      "delta_rmse_sd"
+    ]
+  },
+  "E9_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E9_standard.csv",
+    "columns": [
+      "ablation",
+      "n_seeds",
+      "seeds",
+      "delta_rmse_mean",
+      "delta_rmse_sd"
+    ]
+  }
+}

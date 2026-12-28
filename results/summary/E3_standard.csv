@@ -1,0 +1,6 @@
+model,n_seeds,seeds,pr_auc_mean,pr_auc_sd,recall_at_k_mean,recall_at_k_sd
+isolation_forest,5,"42,43,44,45,46",0.0159,0.0003,0.0115,0.0015
+local_outlier_factor,5,"42,43,44,45,46",0.0149,0.0002,0.0134,0.0020
+one_class_svm,5,"42,43,44,45,46",0.0131,0.0001,0.0072,0.0018
+random_forest,5,"42,43,44,45,46",0.7158,0.0039,0.6952,0.0042
+xgboost,5,"42,43,44,45,46",0.7055,0.0043,0.6990,0.0035

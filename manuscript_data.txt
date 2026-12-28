@@ -1,0 +1,774 @@
+﻿==============================================================================
+PART 1 ÔÇö SUMMARY CSVs (mean +/- SD over 5 seeds, primary split)
+==============================================================================
+
+--- E1_lightweight.csv  (4 rows, 11 cols) ---
+                      model  n_seeds          seeds  rmse_mean  rmse_sd  mae_mean  mae_sd  r2_mean  r2_sd  spearman_mean  spearman_sd
+gradient_boosting_regressor        5 42,43,44,45,46     0.0601   0.0004    0.0474  0.0004   0.8942 0.0028         0.9463       0.0023
+          linear_regression        5 42,43,44,45,46     0.0595   0.0005    0.0469  0.0004   0.8964 0.0028         0.9479       0.0021
+    random_forest_regressor        5 42,43,44,45,46     0.0607   0.0005    0.0478  0.0004   0.8921 0.0032         0.9448       0.0023
+          xgboost_regressor        5 42,43,44,45,46     0.0629   0.0008    0.0495  0.0006   0.8842 0.0045         0.9413       0.0033
+
+--- E1_standard.csv  (4 rows, 11 cols) ---
+                      model  n_seeds          seeds  rmse_mean  rmse_sd  mae_mean  mae_sd  r2_mean  r2_sd  spearman_mean  spearman_sd
+gradient_boosting_regressor        5 42,43,44,45,46     0.0593   0.0005    0.0466  0.0004   0.8981 0.0012         0.9485       0.0005
+          linear_regression        5 42,43,44,45,46     0.0597   0.0006    0.0470  0.0005   0.8966 0.0011         0.9487       0.0005
+    random_forest_regressor        5 42,43,44,45,46     0.0606   0.0005    0.0477  0.0004   0.8933 0.0014         0.9460       0.0006
+          xgboost_regressor        5 42,43,44,45,46     0.0598   0.0006    0.0470  0.0005   0.8963 0.0012         0.9478       0.0005
+
+--- E2_lightweight.csv  (7 rows, 11 cols) ---
+              model  n_seeds          seeds  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  pr_auc_mean  pr_auc_sd  brier_mean  brier_sd
+      decision_tree        5 42,43,44,45,46   0.7189 0.0227        0.9093      0.0037       0.8262     0.0071      0.0787    0.0033
+  gradient_boosting        5 42,43,44,45,46   0.8327 0.0094        0.9216      0.0043       0.8528     0.0091      0.0427    0.0019
+           lightgbm        5 42,43,44,45,46   0.8124 0.0102        0.9149      0.0058       0.8433     0.0091      0.0478    0.0022
+logistic_regression        5 42,43,44,45,46   0.3670 0.0063        0.7395      0.0116       0.4500     0.0198      0.2137    0.0028
+      random_forest        5 42,43,44,45,46   0.8088 0.0104        0.9068      0.0056       0.8418     0.0088      0.0559    0.0026
+                svm        5 42,43,44,45,46   0.3916 0.0254        0.8508      0.0043       0.6251     0.0043      0.0992    0.0012
+            xgboost        5 42,43,44,45,46   0.8270 0.0104        0.9201      0.0061       0.8512     0.0091      0.0440    0.0021
+
+--- E2_standard.csv  (7 rows, 11 cols) ---
+              model  n_seeds          seeds  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  pr_auc_mean  pr_auc_sd  brier_mean  brier_sd
+      decision_tree        5 42,43,44,45,46   0.7868 0.0059        0.9206      0.0014       0.8466     0.0041      0.0670    0.0012
+  gradient_boosting        5 42,43,44,45,46   0.8386 0.0049        0.9278      0.0016       0.8626     0.0030      0.0406    0.0007
+           lightgbm        5 42,43,44,45,46   0.8353 0.0043        0.9279      0.0009       0.8617     0.0026      0.0411    0.0006
+logistic_regression        5 42,43,44,45,46   0.3859 0.0046        0.7629      0.0037       0.4632     0.0059      0.2124    0.0011
+      random_forest        5 42,43,44,45,46   0.8253 0.0050        0.9141      0.0015       0.8519     0.0030      0.0516    0.0008
+                svm        5 42,43,44,45,46   0.4082 0.0096        0.8569      0.0031       0.6642     0.0060      0.0960    0.0012
+            xgboost        5 42,43,44,45,46   0.8373 0.0040        0.9297      0.0010       0.8649     0.0026      0.0405    0.0006
+
+--- E3_lightweight.csv  (5 rows, 7 cols) ---
+               model  n_seeds          seeds  pr_auc_mean  pr_auc_sd  recall_at_k_mean  recall_at_k_sd
+    isolation_forest        5 42,43,44,45,46       0.0177     0.0010            0.0095          0.0070
+local_outlier_factor        5 42,43,44,45,46       0.0185     0.0043            0.0157          0.0102
+       one_class_svm        5 42,43,44,45,46       0.0138     0.0004            0.0081          0.0026
+       random_forest        5 42,43,44,45,46       0.5524     0.0240            0.5137          0.0188
+             xgboost        5 42,43,44,45,46       0.6221     0.0221            0.6207          0.0234
+
+--- E3_standard.csv  (5 rows, 7 cols) ---
+               model  n_seeds          seeds  pr_auc_mean  pr_auc_sd  recall_at_k_mean  recall_at_k_sd
+    isolation_forest        5 42,43,44,45,46       0.0159     0.0003            0.0115          0.0015
+local_outlier_factor        5 42,43,44,45,46       0.0149     0.0002            0.0134          0.0020
+       one_class_svm        5 42,43,44,45,46       0.0131     0.0001            0.0072          0.0018
+       random_forest        5 42,43,44,45,46       0.7158     0.0039            0.6952          0.0042
+             xgboost        5 42,43,44,45,46       0.7055     0.0043            0.6990          0.0035
+
+--- E4_lightweight.csv  (3 rows, 11 cols) ---
+              model  n_seeds          seeds  accuracy_mean  accuracy_sd  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  brier_mean  brier_sd
+logistic_regression        5 42,43,44,45,46         0.6074       0.0107   0.6702 0.0114        0.6584      0.0150      0.2312    0.0035
+      random_forest        5 42,43,44,45,46         0.6413       0.0113   0.7290 0.0092        0.6471      0.0219      0.2190    0.0054
+            xgboost        5 42,43,44,45,46         0.6584       0.0079   0.7738 0.0053        0.6221      0.0209      0.2202    0.0059
+
+--- E4_standard.csv  (3 rows, 11 cols) ---
+              model  n_seeds          seeds  accuracy_mean  accuracy_sd  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  brier_mean  brier_sd
+logistic_regression        5 42,43,44,45,46         0.6114       0.0038   0.6740 0.0055        0.6664      0.0036      0.2294    0.0008
+      random_forest        5 42,43,44,45,46         0.6505       0.0053   0.7388 0.0059        0.6583      0.0040      0.2158    0.0016
+            xgboost        5 42,43,44,45,46         0.6825       0.0038   0.7980 0.0031        0.6563      0.0043      0.2049    0.0020
+
+--- E5_lightweight.csv  (6 rows, 11 cols) ---
+              model  n_seeds          seeds  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  pr_auc_mean  pr_auc_sd  brier_mean  brier_sd
+  gradient_boosting        5 42,43,44,45,46   0.6815 0.0439        0.9738      0.0049       0.8005     0.0449      0.0335    0.0037
+           lightgbm        5 42,43,44,45,46   0.6927 0.0373        0.9752      0.0047       0.8115     0.0433      0.0373    0.0042
+logistic_regression        5 42,43,44,45,46   0.5084 0.0211        0.9515      0.0074       0.7512     0.0343      0.0902    0.0057
+      random_forest        5 42,43,44,45,46   0.7118 0.0241        0.9754      0.0034       0.8062     0.0229      0.0375    0.0016
+rule_based_baseline        5 42,43,44,45,46   0.6475 0.0197        0.9368      0.0096       0.7314     0.0245      0.2690    0.0013
+            xgboost        5 42,43,44,45,46   0.6995 0.0446        0.9779      0.0035       0.8203     0.0353      0.0322    0.0033
+
+--- E5_standard.csv  (6 rows, 11 cols) ---
+              model  n_seeds          seeds  f1_mean  f1_sd  roc_auc_mean  roc_auc_sd  pr_auc_mean  pr_auc_sd  brier_mean  brier_sd
+  gradient_boosting        5 42,43,44,45,46   0.7595 0.0078        0.9844      0.0009       0.8695     0.0057      0.0254    0.0007
+           lightgbm        5 42,43,44,45,46   0.7694 0.0098        0.9844      0.0011       0.8718     0.0067      0.0265    0.0009
+logistic_regression        5 42,43,44,45,46   0.5129 0.0095        0.9521      0.0025       0.7495     0.0083      0.0915    0.0021
+      random_forest        5 42,43,44,45,46   0.7645 0.0088        0.9834      0.0007       0.8624     0.0050      0.0306    0.0006
+rule_based_baseline        5 42,43,44,45,46   0.6549 0.0084        0.9352      0.0030       0.7222     0.0082      0.2693    0.0004
+            xgboost        5 42,43,44,45,46   0.7707 0.0088        0.9851      0.0009       0.8759     0.0055      0.0250    0.0007
+
+--- E6_lightweight.csv  (30 rows, 15 cols) ---
+       source_experiment                                                 model_file             estimator_name             dataset               target           task status  shap_ran  permutation_ran  pdp_ran  report_built  skipped_reason  _seed    _profile                                               _folder
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     42 lightweight E6_run_experiments_lightweight_20261227_162305_fbeb53
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     43 lightweight E6_run_experiments_lightweight_20261227_162938_c59214
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     44 lightweight E6_run_experiments_lightweight_20261227_163555_c21b77
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     45 lightweight E6_run_experiments_lightweight_20261227_164214_83a6c2
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     46 lightweight E6_run_experiments_lightweight_20261227_164820_fc964c
+
+--- E6_standard.csv  (30 rows, 15 cols) ---
+       source_experiment                                                 model_file             estimator_name             dataset               target           task status  shap_ran  permutation_ran  pdp_ran  report_built  skipped_reason  _seed _profile                                            _folder
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     42 standard E6_run_experiments_standard_20261227_172109_dfb63a
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     43 standard E6_run_experiments_standard_20261227_201438_8e4bcd
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     44 standard E6_run_experiments_standard_20261227_230553_43af0d
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     45 standard E6_run_experiments_standard_20261228_020024_51160e
+experiment_01_engagement gradient_boosting_regressor__generalization__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+experiment_01_engagement        gradient_boosting_regressor__primary__seed42.joblib  GradientBoostingRegressor            students     engagement_score     regression     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+ experiment_02_marketing                      decision_tree__primary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+ experiment_02_marketing                    decision_tree__secondary__seed42.joblib     DecisionTreeClassifier marketing_campaigns            converted classification     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+      experiment_05_defi           gradient_boosting__generalization__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+      experiment_05_defi                  gradient_boosting__primary__seed42.joblib GradientBoostingClassifier   defi_transactions financial_risk_label classification     OK      True             True     True          True             NaN     46 standard E6_run_experiments_standard_20261228_045437_b7962f
+
+--- E7_lightweight.csv  (64 rows, 10 cols) ---
+                       variant                       model  n_seeds          seeds  rmse_mean  rmse_sd  mae_mean  mae_sd  r2_mean  r2_sd
+                all_integrated gradient_boosting_regressor        5 42,43,44,45,46     0.0165   0.0034    0.0125  0.0022   0.2619 0.1393
+                all_integrated           linear_regression        5 42,43,44,45,46     0.0119   0.0033    0.0098  0.0026   0.5551 0.2005
+                all_integrated     random_forest_regressor        5 42,43,44,45,46     0.0144   0.0027    0.0107  0.0022   0.4341 0.1674
+                all_integrated           xgboost_regressor        5 42,43,44,45,46     0.0140   0.0030    0.0105  0.0023   0.4326 0.2047
+      pairwise:blockchain+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0195   0.0044    0.0147  0.0029  -0.0290 0.0910
+      pairwise:blockchain+defi           linear_regression        5 42,43,44,45,46     0.0186   0.0041    0.0143  0.0030   0.0770 0.0996
+      pairwise:blockchain+defi     random_forest_regressor        5 42,43,44,45,46     0.0185   0.0041    0.0141  0.0028   0.0985 0.0608
+      pairwise:blockchain+defi           xgboost_regressor        5 42,43,44,45,46     0.0207   0.0044    0.0158  0.0029  -0.1574 0.1176
+pairwise:blockchain+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0213   0.0042    0.0164  0.0026  -0.2304 0.0779
+pairwise:blockchain+tokenomics           linear_regression        5 42,43,44,45,46     0.0197   0.0041    0.0153  0.0028  -0.0302 0.0527
+pairwise:blockchain+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0196   0.0035    0.0153  0.0023  -0.0272 0.0923
+pairwise:blockchain+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0212   0.0039    0.0163  0.0025  -0.2213 0.2077
+pairwise:engagement+blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0191   0.0042    0.0142  0.0023   0.0083 0.2263
+pairwise:engagement+blockchain           linear_regression        5 42,43,44,45,46     0.0181   0.0040    0.0138  0.0024   0.1210 0.1784
+pairwise:engagement+blockchain     random_forest_regressor        5 42,43,44,45,46     0.0180   0.0039    0.0135  0.0024   0.1342 0.1783
+pairwise:engagement+blockchain           xgboost_regressor        5 42,43,44,45,46     0.0196   0.0045    0.0147  0.0028  -0.0334 0.2482
+      pairwise:engagement+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0181   0.0046    0.0133  0.0031   0.1237 0.2179
+      pairwise:engagement+defi           linear_regression        5 42,43,44,45,46     0.0173   0.0038    0.0130  0.0025   0.2122 0.1262
+      pairwise:engagement+defi     random_forest_regressor        5 42,43,44,45,46     0.0175   0.0043    0.0128  0.0028   0.1926 0.1806
+      pairwise:engagement+defi           xgboost_regressor        5 42,43,44,45,46     0.0189   0.0051    0.0142  0.0030   0.0415 0.2432
+pairwise:engagement+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0197   0.0047    0.0150  0.0029  -0.0279 0.2249
+pairwise:engagement+tokenomics           linear_regression        5 42,43,44,45,46     0.0186   0.0038    0.0140  0.0023   0.0962 0.1030
+pairwise:engagement+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0189   0.0043    0.0142  0.0027   0.0565 0.1843
+pairwise:engagement+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0205   0.0059    0.0153  0.0036  -0.1220 0.3369
+ pairwise:marketing+blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0185   0.0033    0.0145  0.0024   0.0346 0.1704
+ pairwise:marketing+blockchain           linear_regression        5 42,43,44,45,46     0.0157   0.0031    0.0127  0.0028   0.2697 0.1569
+ pairwise:marketing+blockchain     random_forest_regressor        5 42,43,44,45,46     0.0170   0.0027    0.0135  0.0023   0.1898 0.1629
+ pairwise:marketing+blockchain           xgboost_regressor        5 42,43,44,45,46     0.0178   0.0030    0.0142  0.0026   0.0612 0.2754
+       pairwise:marketing+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0175   0.0037    0.0136  0.0026   0.1461 0.1054
+       pairwise:marketing+defi           linear_regression        5 42,43,44,45,46     0.0146   0.0032    0.0120  0.0029   0.3735 0.1587
+       pairwise:marketing+defi     random_forest_regressor        5 42,43,44,45,46     0.0160   0.0032    0.0127  0.0026   0.2904 0.1558
+       pairwise:marketing+defi           xgboost_regressor        5 42,43,44,45,46     0.0167   0.0041    0.0131  0.0027   0.1849 0.3052
+ pairwise:marketing+engagement gradient_boosting_regressor        5 42,43,44,45,46     0.0177   0.0033    0.0134  0.0022   0.1450 0.1325
+ pairwise:marketing+engagement           linear_regression        5 42,43,44,45,46     0.0144   0.0025    0.0113  0.0018   0.3849 0.1641
+ pairwise:marketing+engagement     random_forest_regressor        5 42,43,44,45,46     0.0158   0.0024    0.0119  0.0016   0.3103 0.1608
+ pairwise:marketing+engagement           xgboost_regressor        5 42,43,44,45,46     0.0159   0.0027    0.0125  0.0020   0.2586 0.1972
+ pairwise:marketing+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0194   0.0037    0.0149  0.0025  -0.0179 0.1097
+ pairwise:marketing+tokenomics           linear_regression        5 42,43,44,45,46     0.0160   0.0033    0.0127  0.0026   0.2554 0.1776
+ pairwise:marketing+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0175   0.0029    0.0139  0.0022   0.1403 0.1778
+ pairwise:marketing+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0178   0.0026    0.0139  0.0018   0.0721 0.2348
+      pairwise:tokenomics+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0196   0.0042    0.0150  0.0027  -0.0178 0.0715
+      pairwise:tokenomics+defi           linear_regression        5 42,43,44,45,46     0.0186   0.0039    0.0143  0.0028   0.0948 0.0567
+      pairwise:tokenomics+defi     random_forest_regressor        5 42,43,44,45,46     0.0195   0.0043    0.0149  0.0029   0.0002 0.0866
+      pairwise:tokenomics+defi           xgboost_regressor        5 42,43,44,45,46     0.0216   0.0048    0.0159  0.0027  -0.2620 0.1939
+             single:blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0204   0.0038    0.0155  0.0024  -0.1232 0.0573
+             single:blockchain           linear_regression        5 42,43,44,45,46     0.0197   0.0039    0.0153  0.0027  -0.0297 0.0725
+             single:blockchain     random_forest_regressor        5 42,43,44,45,46     0.0197   0.0035    0.0153  0.0024  -0.0433 0.0879
+             single:blockchain           xgboost_regressor        5 42,43,44,45,46     0.0245   0.0043    0.0187  0.0030  -0.7033 0.1917
+                   single:defi gradient_boosting_regressor        5 42,43,44,45,46     0.0191   0.0042    0.0145  0.0028   0.0413 0.0510
+                   single:defi           linear_regression        5 42,43,44,45,46     0.0186   0.0040    0.0143  0.0029   0.0902 0.0559
+                   single:defi     random_forest_regressor        5 42,43,44,45,46     0.0192   0.0042    0.0146  0.0029   0.0291 0.0609
+                   single:defi           xgboost_regressor        5 42,43,44,45,46     0.0223   0.0056    0.0167  0.0034  -0.4473 0.4330
+             single:engagement gradient_boosting_regressor        5 42,43,44,45,46     0.0189   0.0045    0.0141  0.0027   0.0407 0.2151
+             single:engagement           linear_regression        5 42,43,44,45,46     0.0183   0.0038    0.0138  0.0022   0.1173 0.1083
+             single:engagement     random_forest_regressor        5 42,43,44,45,46     0.0189   0.0046    0.0141  0.0030   0.0545 0.2057
+             single:engagement           xgboost_regressor        5 42,43,44,45,46     0.0247   0.0078    0.0183  0.0047  -0.6939 0.6071
+              single:marketing gradient_boosting_regressor        5 42,43,44,45,46     0.0187   0.0035    0.0144  0.0025   0.0481 0.1005
+              single:marketing           linear_regression        5 42,43,44,45,46     0.0161   0.0033    0.0129  0.0027   0.2476 0.1748
+              single:marketing     random_forest_regressor        5 42,43,44,45,46     0.0173   0.0031    0.0139  0.0026   0.1597 0.1791
+              single:marketing           xgboost_regressor        5 42,43,44,45,46     0.0198   0.0034    0.0156  0.0025  -0.1911 0.3966
+             single:tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0202   0.0042    0.0156  0.0027  -0.0674 0.0403
+             single:tokenomics           linear_regression        5 42,43,44,45,46     0.0197   0.0041    0.0153  0.0028  -0.0178 0.0419
+             single:tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0207   0.0042    0.0160  0.0028  -0.1246 0.0590
+             single:tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0220   0.0052    0.0163  0.0033  -0.3750 0.3804
+
+--- E7_standard.csv  (64 rows, 10 cols) ---
+                       variant                       model  n_seeds          seeds  rmse_mean  rmse_sd  mae_mean  mae_sd  r2_mean  r2_sd
+                all_integrated gradient_boosting_regressor        5 42,43,44,45,46     0.0163   0.0017    0.0130  0.0015   0.1759 0.0702
+                all_integrated           linear_regression        5 42,43,44,45,46     0.0150   0.0017    0.0121  0.0015   0.2923 0.1050
+                all_integrated     random_forest_regressor        5 42,43,44,45,46     0.0154   0.0018    0.0123  0.0017   0.2665 0.0677
+                all_integrated           xgboost_regressor        5 42,43,44,45,46     0.0162   0.0015    0.0128  0.0015   0.1760 0.0644
+      pairwise:blockchain+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0187   0.0023    0.0149  0.0019  -0.0777 0.0205
+      pairwise:blockchain+defi           linear_regression        5 42,43,44,45,46     0.0173   0.0020    0.0138  0.0019   0.0820 0.0434
+      pairwise:blockchain+defi     random_forest_regressor        5 42,43,44,45,46     0.0180   0.0022    0.0143  0.0019   0.0002 0.0416
+      pairwise:blockchain+defi           xgboost_regressor        5 42,43,44,45,46     0.0203   0.0026    0.0162  0.0022  -0.2628 0.0814
+pairwise:blockchain+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0191   0.0022    0.0152  0.0019  -0.1252 0.0350
+pairwise:blockchain+tokenomics           linear_regression        5 42,43,44,45,46     0.0178   0.0022    0.0141  0.0019   0.0314 0.0352
+pairwise:blockchain+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0184   0.0021    0.0146  0.0018  -0.0374 0.0359
+pairwise:blockchain+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0196   0.0021    0.0156  0.0018  -0.1954 0.0810
+pairwise:engagement+blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0178   0.0020    0.0141  0.0018   0.0252 0.0689
+pairwise:engagement+blockchain           linear_regression        5 42,43,44,45,46     0.0167   0.0019    0.0131  0.0017   0.1409 0.0876
+pairwise:engagement+blockchain     random_forest_regressor        5 42,43,44,45,46     0.0170   0.0019    0.0134  0.0017   0.1065 0.0701
+pairwise:engagement+blockchain           xgboost_regressor        5 42,43,44,45,46     0.0184   0.0021    0.0145  0.0018  -0.0477 0.0598
+      pairwise:engagement+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0169   0.0017    0.0133  0.0015   0.1221 0.0698
+      pairwise:engagement+defi           linear_regression        5 42,43,44,45,46     0.0159   0.0016    0.0125  0.0014   0.2147 0.1002
+      pairwise:engagement+defi     random_forest_regressor        5 42,43,44,45,46     0.0161   0.0016    0.0127  0.0015   0.1974 0.0708
+      pairwise:engagement+defi           xgboost_regressor        5 42,43,44,45,46     0.0180   0.0019    0.0141  0.0017   0.0028 0.0827
+pairwise:engagement+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0179   0.0019    0.0141  0.0017   0.0148 0.0819
+pairwise:engagement+tokenomics           linear_regression        5 42,43,44,45,46     0.0167   0.0019    0.0132  0.0016   0.1350 0.0829
+pairwise:engagement+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0173   0.0019    0.0136  0.0016   0.0821 0.0859
+pairwise:engagement+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0187   0.0018    0.0147  0.0015  -0.0884 0.0935
+ pairwise:marketing+blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0189   0.0025    0.0151  0.0022  -0.0933 0.0294
+ pairwise:marketing+blockchain           linear_regression        5 42,43,44,45,46     0.0174   0.0022    0.0140  0.0022   0.0719 0.0251
+ pairwise:marketing+blockchain     random_forest_regressor        5 42,43,44,45,46     0.0182   0.0024    0.0146  0.0022  -0.0231 0.0421
+ pairwise:marketing+blockchain           xgboost_regressor        5 42,43,44,45,46     0.0202   0.0026    0.0161  0.0022  -0.2658 0.0874
+       pairwise:marketing+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0181   0.0022    0.0145  0.0020  -0.0114 0.0518
+       pairwise:marketing+defi           linear_regression        5 42,43,44,45,46     0.0166   0.0019    0.0135  0.0019   0.1443 0.0561
+       pairwise:marketing+defi     random_forest_regressor        5 42,43,44,45,46     0.0176   0.0022    0.0141  0.0020   0.0497 0.0789
+       pairwise:marketing+defi           xgboost_regressor        5 42,43,44,45,46     0.0197   0.0024    0.0157  0.0022  -0.2047 0.1181
+ pairwise:marketing+engagement gradient_boosting_regressor        5 42,43,44,45,46     0.0170   0.0019    0.0136  0.0018   0.1050 0.0705
+ pairwise:marketing+engagement           linear_regression        5 42,43,44,45,46     0.0159   0.0018    0.0127  0.0015   0.2179 0.0891
+ pairwise:marketing+engagement     random_forest_regressor        5 42,43,44,45,46     0.0165   0.0018    0.0131  0.0016   0.1639 0.0600
+ pairwise:marketing+engagement           xgboost_regressor        5 42,43,44,45,46     0.0182   0.0019    0.0144  0.0016  -0.0244 0.0777
+ pairwise:marketing+tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0181   0.0021    0.0143  0.0019  -0.0055 0.0460
+ pairwise:marketing+tokenomics           linear_regression        5 42,43,44,45,46     0.0170   0.0020    0.0137  0.0018   0.1087 0.0325
+ pairwise:marketing+tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0179   0.0020    0.0142  0.0018   0.0133 0.0400
+ pairwise:marketing+tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0186   0.0021    0.0147  0.0017  -0.0741 0.0792
+      pairwise:tokenomics+defi gradient_boosting_regressor        5 42,43,44,45,46     0.0179   0.0019    0.0143  0.0016   0.0084 0.0485
+      pairwise:tokenomics+defi           linear_regression        5 42,43,44,45,46     0.0169   0.0018    0.0134  0.0016   0.1153 0.0564
+      pairwise:tokenomics+defi     random_forest_regressor        5 42,43,44,45,46     0.0179   0.0020    0.0142  0.0017   0.0193 0.0463
+      pairwise:tokenomics+defi           xgboost_regressor        5 42,43,44,45,46     0.0187   0.0022    0.0148  0.0016  -0.0821 0.0258
+             single:blockchain gradient_boosting_regressor        5 42,43,44,45,46     0.0194   0.0025    0.0153  0.0022  -0.1512 0.0234
+             single:blockchain           linear_regression        5 42,43,44,45,46     0.0181   0.0024    0.0144  0.0022  -0.0028 0.0105
+             single:blockchain     random_forest_regressor        5 42,43,44,45,46     0.0191   0.0025    0.0152  0.0022  -0.1186 0.0169
+             single:blockchain           xgboost_regressor        5 42,43,44,45,46     0.0219   0.0030    0.0174  0.0024  -0.4810 0.0712
+                   single:defi gradient_boosting_regressor        5 42,43,44,45,46     0.0180   0.0020    0.0144  0.0019   0.0039 0.0371
+                   single:defi           linear_regression        5 42,43,44,45,46     0.0173   0.0019    0.0138  0.0019   0.0802 0.0422
+                   single:defi     random_forest_regressor        5 42,43,44,45,46     0.0183   0.0019    0.0146  0.0018  -0.0250 0.0453
+                   single:defi           xgboost_regressor        5 42,43,44,45,46     0.0207   0.0024    0.0163  0.0019  -0.3204 0.0560
+             single:engagement gradient_boosting_regressor        5 42,43,44,45,46     0.0175   0.0018    0.0138  0.0016   0.0588 0.0671
+             single:engagement           linear_regression        5 42,43,44,45,46     0.0167   0.0019    0.0131  0.0016   0.1362 0.0840
+             single:engagement     random_forest_regressor        5 42,43,44,45,46     0.0174   0.0019    0.0138  0.0016   0.0688 0.0672
+             single:engagement           xgboost_regressor        5 42,43,44,45,46     0.0198   0.0018    0.0155  0.0016  -0.2196 0.1119
+              single:marketing gradient_boosting_regressor        5 42,43,44,45,46     0.0183   0.0025    0.0147  0.0023  -0.0317 0.0267
+              single:marketing           linear_regression        5 42,43,44,45,46     0.0174   0.0022    0.0140  0.0021   0.0724 0.0232
+              single:marketing     random_forest_regressor        5 42,43,44,45,46     0.0185   0.0024    0.0148  0.0022  -0.0485 0.0324
+              single:marketing           xgboost_regressor        5 42,43,44,45,46     0.0209   0.0029    0.0168  0.0025  -0.3475 0.0536
+             single:tokenomics gradient_boosting_regressor        5 42,43,44,45,46     0.0181   0.0021    0.0143  0.0017  -0.0105 0.0382
+             single:tokenomics           linear_regression        5 42,43,44,45,46     0.0178   0.0021    0.0141  0.0019   0.0321 0.0316
+             single:tokenomics     random_forest_regressor        5 42,43,44,45,46     0.0184   0.0022    0.0145  0.0017  -0.0431 0.0355
+             single:tokenomics           xgboost_regressor        5 42,43,44,45,46     0.0189   0.0022    0.0145  0.0015  -0.1077 0.0793
+
+--- E8_lightweight.csv  (20 rows, 6 cols) ---
+              axis  level  n_seeds          seeds  rmse_mean  rmse_sd
+distribution_shift   0.10        5 42,43,44,45,46     0.0138   0.0040
+distribution_shift   0.20        5 42,43,44,45,46     0.0149   0.0055
+distribution_shift   0.30        5 42,43,44,45,46     0.0144   0.0038
+   noise_injection   0.00        5 42,43,44,45,46     0.0119   0.0033
+   noise_injection   0.05        5 42,43,44,45,46     0.0133   0.0029
+   noise_injection   0.10        5 42,43,44,45,46     0.0154   0.0028
+   noise_injection   0.20        5 42,43,44,45,46     0.0175   0.0030
+    seed_variation  42.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  43.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  44.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  45.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  46.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  47.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  48.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  49.00        5 42,43,44,45,46     0.0119   0.0033
+    seed_variation  50.00        5 42,43,44,45,46     0.0119   0.0033
+       subsampling   0.25        5 42,43,44,45,46     0.0146   0.0034
+       subsampling   0.50        5 42,43,44,45,46     0.0127   0.0035
+       subsampling   0.75        5 42,43,44,45,46     0.0120   0.0031
+       subsampling   1.00        5 42,43,44,45,46     0.0119   0.0033
+
+--- E8_standard.csv  (20 rows, 6 cols) ---
+              axis  level  n_seeds          seeds  rmse_mean  rmse_sd
+distribution_shift   0.10        5 42,43,44,45,46     0.0153   0.0019
+distribution_shift   0.20        5 42,43,44,45,46     0.0153   0.0017
+distribution_shift   0.30        5 42,43,44,45,46     0.0153   0.0018
+   noise_injection   0.00        5 42,43,44,45,46     0.0150   0.0017
+   noise_injection   0.05        5 42,43,44,45,46     0.0159   0.0016
+   noise_injection   0.10        5 42,43,44,45,46     0.0171   0.0019
+   noise_injection   0.20        5 42,43,44,45,46     0.0178   0.0022
+    seed_variation  42.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  43.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  44.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  45.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  46.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  47.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  48.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  49.00        5 42,43,44,45,46     0.0150   0.0017
+    seed_variation  50.00        5 42,43,44,45,46     0.0150   0.0017
+       subsampling   0.25        5 42,43,44,45,46     0.0158   0.0016
+       subsampling   0.50        5 42,43,44,45,46     0.0154   0.0017
+       subsampling   0.75        5 42,43,44,45,46     0.0150   0.0017
+       subsampling   1.00        5 42,43,44,45,46     0.0150   0.0017
+
+--- E9_lightweight.csv  (6 rows, 5 cols) ---
+               ablation  n_seeds          seeds  delta_rmse_mean  delta_rmse_sd
+  baseline_all_features        5 42,43,44,45,46           0.0000         0.0000
+group:domain_blockchain        5 42,43,44,45,46           0.0009         0.0008
+      group:domain_defi        5 42,43,44,45,46           0.0019         0.0008
+group:domain_engagement        5 42,43,44,45,46           0.0020         0.0025
+ group:domain_marketing        5 42,43,44,45,46           0.0052         0.0040
+group:domain_tokenomics        5 42,43,44,45,46           0.0001         0.0002
+
+--- E9_standard.csv  (6 rows, 5 cols) ---
+               ablation  n_seeds          seeds  delta_rmse_mean  delta_rmse_sd
+  baseline_all_features        5 42,43,44,45,46           0.0000         0.0000
+group:domain_blockchain        5 42,43,44,45,46           0.0001         0.0001
+      group:domain_defi        5 42,43,44,45,46           0.0008         0.0004
+group:domain_engagement        5 42,43,44,45,46           0.0012         0.0008
+ group:domain_marketing        5 42,43,44,45,46           0.0008         0.0003
+group:domain_tokenomics        5 42,43,44,45,46          -0.0000         0.0000
+
+==============================================================================
+PART 2 ÔÇö E4 ASSOCIATION STATS PER SEED
+==============================================================================
+
+[lightweight seed=42]  E4_run_experiments_lightweight_20261227_162305_fbeb53
+  association: {'chi2_dof': 1, 'chi2_pvalue': 5.050591317575628e-07, 'chi2_stat': 25.244403334861335, 'n_participants': 2143, 'n_students': 5000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6517325866293314, 'retention_rate_participants': 0.7190853943070462, 'spearman_pvalue': 8.230461986698396e-08, 'spearman_rho': 0.07574016135900834}
+  experiment: E4
+
+[lightweight seed=43]  E4_run_experiments_lightweight_20261227_162938_c59214
+  association: {'chi2_dof': 1, 'chi2_pvalue': 1.728937146199412e-05, 'chi2_stat': 18.466758844253437, 'n_participants': 2180, 'n_students': 5000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6418439716312057, 'retention_rate_participants': 0.7, 'spearman_pvalue': 2.730649007578444e-06, 'spearman_rho': 0.06627174863303432}
+  experiment: E4
+
+[lightweight seed=44]  E4_run_experiments_lightweight_20261227_163555_c21b77
+  association: {'chi2_dof': 1, 'chi2_pvalue': 5.794985046313354e-09, 'chi2_stat': 33.90231014968984, 'n_participants': 2243, 'n_students': 5000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6398258977149075, 'retention_rate_participants': 0.7177886758805172, 'spearman_pvalue': 1.297461936410594e-09, 'spearman_rho': 0.08567400735557802}
+  experiment: E4
+
+[lightweight seed=45]  E4_run_experiments_lightweight_20261227_164214_83a6c2
+  association: {'chi2_dof': 1, 'chi2_pvalue': 1.0133137629696278e-11, 'chi2_stat': 46.30256194345351, 'n_participants': 2186, 'n_students': 5000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6346837242359631, 'retention_rate_participants': 0.7259835315645013, 'spearman_pvalue': 7.641475684409581e-13, 'spearman_rho': 0.10112821350840029}
+  experiment: E4
+
+[lightweight seed=46]  E4_run_experiments_lightweight_20261227_164820_fc964c
+  association: {'chi2_dof': 1, 'chi2_pvalue': 9.605056431323108e-16, 'chi2_stat': 64.50985840304, 'n_participants': 2154, 'n_students': 5000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6335207308503162, 'retention_rate_participants': 0.7409470752089137, 'spearman_pvalue': 9.307864591502151e-18, 'spearman_rho': 0.1209549929417239}
+  experiment: E4
+
+[standard seed=42]  E4_run_experiments_standard_20261227_172109_dfb63a
+  association: {'chi2_dof': 1, 'chi2_pvalue': 1.0407180442208178e-56, 'chi2_stat': 251.82154045428362, 'n_participants': 21632, 'n_students': 50000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6464678510998308, 'retention_rate_participants': 0.7135724852071006, 'spearman_pvalue': 2.5076875232042116e-68, 'spearman_rho': 0.07800256427814024}
+  experiment: E4
+
+[standard seed=43]  E4_run_experiments_standard_20261227_201438_8e4bcd
+  association: {'chi2_dof': 1, 'chi2_pvalue': 1.3448207640892651e-68, 'chi2_stat': 306.37617927070056, 'n_participants': 21627, 'n_students': 50000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6547774292461143, 'retention_rate_participants': 0.7281176307393535, 'spearman_pvalue': 9.866605787516102e-83, 'spearman_rho': 0.08601398686672267}
+  experiment: E4
+
+[standard seed=44]  E4_run_experiments_standard_20261227_230553_43af0d
+  association: {'chi2_dof': 1, 'chi2_pvalue': 2.1214309569318205e-64, 'chi2_stat': 287.1083614346971, 'n_participants': 21667, 'n_students': 50000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6413016623724985, 'retention_rate_participants': 0.7131121059676006, 'spearman_pvalue': 2.3398122394689775e-75, 'spearman_rho': 0.08201094137132249}
+  experiment: E4
+
+[standard seed=45]  E4_run_experiments_standard_20261228_020024_51160e
+  association: {'chi2_dof': 1, 'chi2_pvalue': 8.185361552340388e-56, 'chi2_stat': 247.71298822120656, 'n_participants': 21679, 'n_students': 50000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6468345044313407, 'retention_rate_participants': 0.7133631625074958, 'spearman_pvalue': 4.066460136218362e-70, 'spearman_rho': 0.0790426283962986}
+  experiment: E4
+
+[standard seed=46]  E4_run_experiments_standard_20261228_045437_b7962f
+  association: {'chi2_dof': 1, 'chi2_pvalue': 2.913013045583507e-61, 'chi2_stat': 272.7097469366038, 'n_participants': 21704, 'n_students': 50000, 'note': 'Descriptive association only. No causal claim is made. Formal inference is performed in Phase 8.', 'retention_rate_non_participants': 0.6480067854113656, 'retention_rate_participants': 0.7176557316623664, 'spearman_pvalue': 1.3009883582414703e-75, 'spearman_rho': 0.08215258336346057}
+  experiment: E4
+
+==============================================================================
+PART 3 ÔÇö E7 LEAVE-ONE-UNIVERSITY-OUT (generalization split)
+==============================================================================
+
+--- E7 lightweight LOUO ---
+                       variant                       model  rmse_mean  rmse_sd   r2_mean    r2_sd  n_seeds
+                all_integrated     random_forest_regressor   0.016901 0.008336 -0.176653 1.068003        5
+                all_integrated           xgboost_regressor   0.017827 0.006341 -0.310834 0.963948        5
+       pairwise:marketing+defi           linear_regression   0.017836 0.006893 -0.361210 1.110973        5
+ pairwise:marketing+engagement     random_forest_regressor   0.017948 0.009050 -0.341203 1.237510        5
+ pairwise:marketing+engagement           xgboost_regressor   0.018070 0.009206 -0.441810 1.527555        5
+                all_integrated           linear_regression   0.018255 0.010190 -0.639564 1.558164        5
+                all_integrated gradient_boosting_regressor   0.018301 0.008712 -0.400393 1.395110        5
+ pairwise:marketing+engagement gradient_boosting_regressor   0.018859 0.009219 -0.482621 1.445125        5
+       pairwise:marketing+defi     random_forest_regressor   0.018972 0.007359 -0.434527 0.947916        5
+ pairwise:marketing+tokenomics           linear_regression   0.019227 0.006660 -0.533326 1.030356        5
+              single:marketing           linear_regression   0.019424 0.006757 -0.569378 1.052562        5
+ pairwise:marketing+blockchain           linear_regression   0.019710 0.006637 -0.623490 1.066670        5
+              single:marketing     random_forest_regressor   0.019751 0.008018 -0.570635 1.124986        5
+ pairwise:marketing+tokenomics     random_forest_regressor   0.019998 0.008094 -0.582732 1.067693        5
+       pairwise:marketing+defi           xgboost_regressor   0.020147 0.006447 -0.521944 0.705753        5
+ pairwise:marketing+blockchain           xgboost_regressor   0.020545 0.006631 -0.699210 0.907415        5
+ pairwise:marketing+blockchain     random_forest_regressor   0.020680 0.006849 -0.704749 0.917552        5
+       pairwise:marketing+defi gradient_boosting_regressor   0.020899 0.006897 -0.620433 0.794329        5
+pairwise:engagement+blockchain     random_forest_regressor   0.020909 0.007194 -0.707157 1.082239        5
+      pairwise:engagement+defi     random_forest_regressor   0.020940 0.008333 -0.677161 1.192502        5
+ pairwise:marketing+tokenomics gradient_boosting_regressor   0.020988 0.008430 -0.681496 1.051397        5
+              single:marketing gradient_boosting_regressor   0.021136 0.007331 -0.741420 1.025881        5
+      pairwise:engagement+defi gradient_boosting_regressor   0.021188 0.008587 -0.752800 1.339663        5
+ pairwise:marketing+engagement           linear_regression   0.021244 0.008209 -0.993005 1.522833        5
+pairwise:engagement+tokenomics gradient_boosting_regressor   0.021431 0.008258 -0.787128 1.270889        5
+             single:engagement gradient_boosting_regressor   0.021451 0.008534 -0.807692 1.377453        5
+pairwise:engagement+blockchain gradient_boosting_regressor   0.021501 0.007717 -0.823541 1.249456        5
+      pairwise:tokenomics+defi           linear_regression   0.021647 0.007725 -0.788628 1.096466        5
+pairwise:engagement+tokenomics     random_forest_regressor   0.021738 0.007509 -0.843641 1.178749        5
+ pairwise:marketing+tokenomics           xgboost_regressor   0.021816 0.007080 -0.916684 1.116580        5
+ pairwise:marketing+blockchain gradient_boosting_regressor   0.021861 0.006543 -0.817364 0.764316        5
+      pairwise:blockchain+defi           linear_regression   0.021921 0.007377 -0.849675 1.064797        5
+      pairwise:engagement+defi           linear_regression   0.021970 0.007440 -1.139577 1.609045        5
+                   single:defi           linear_regression   0.022078 0.007903 -0.858513 1.110553        5
+              single:marketing           xgboost_regressor   0.022239 0.007770 -0.941001 1.256307        5
+      pairwise:blockchain+defi     random_forest_regressor   0.022305 0.007742 -0.839659 0.935703        5
+             single:engagement     random_forest_regressor   0.022531 0.007944 -1.032778 1.407135        5
+      pairwise:tokenomics+defi     random_forest_regressor   0.022800 0.008094 -0.890670 0.924562        5
+                   single:defi     random_forest_regressor   0.022830 0.007095 -0.924083 0.802446        5
+                   single:defi gradient_boosting_regressor   0.022879 0.007190 -0.964648 0.931539        5
+             single:tokenomics           linear_regression   0.022952 0.006963 -1.008144 0.977865        5
+      pairwise:blockchain+defi gradient_boosting_regressor   0.022986 0.008348 -0.901301 0.880276        5
+pairwise:blockchain+tokenomics           linear_regression   0.023169 0.006157 -1.073730 0.923259        5
+             single:blockchain     random_forest_regressor   0.023389 0.006868 -1.089581 0.926785        5
+pairwise:blockchain+tokenomics     random_forest_regressor   0.023453 0.006626 -1.084779 0.835363        5
+             single:blockchain           linear_regression   0.023526 0.006305 -1.119329 0.919475        5
+      pairwise:tokenomics+defi gradient_boosting_regressor   0.023614 0.008640 -1.075428 1.196390        5
+             single:engagement           linear_regression   0.023639 0.006239 -1.366009 1.453787        5
+      pairwise:blockchain+defi           xgboost_regressor   0.023770 0.006721 -1.093608 0.762268        5
+pairwise:engagement+tokenomics           linear_regression   0.023806 0.006104 -1.388403 1.429283        5
+      pairwise:engagement+defi           xgboost_regressor   0.023944 0.005581 -1.414002 1.349211        5
+             single:blockchain gradient_boosting_regressor   0.024021 0.006896 -1.165201 0.869528        5
+             single:tokenomics gradient_boosting_regressor   0.024027 0.008151 -1.144927 1.079348        5
+pairwise:engagement+blockchain           linear_regression   0.024030 0.006206 -1.343927 1.227629        5
+pairwise:engagement+blockchain           xgboost_regressor   0.024349 0.006224 -1.480675 1.478846        5
+                   single:defi           xgboost_regressor   0.024432 0.006732 -1.256659 0.929890        5
+pairwise:blockchain+tokenomics gradient_boosting_regressor   0.024562 0.006788 -1.237179 0.741314        5
+             single:engagement           xgboost_regressor   0.024579 0.009983 -1.246789 1.504787        5
+pairwise:blockchain+tokenomics           xgboost_regressor   0.024742 0.005188 -1.357736 0.775891        5
+             single:tokenomics     random_forest_regressor   0.024758 0.007790 -1.238384 0.885500        5
+pairwise:engagement+tokenomics           xgboost_regressor   0.025365 0.007152 -1.566258 1.497128        5
+             single:blockchain           xgboost_regressor   0.026239 0.004984 -1.734007 1.098134        5
+      pairwise:tokenomics+defi           xgboost_regressor   0.028210 0.013231 -1.775429 1.407114        5
+             single:tokenomics           xgboost_regressor   0.031226 0.011652 -2.642550 1.724669        5
+
+--- E7 standard LOUO ---
+                       variant                       model  rmse_mean  rmse_sd   r2_mean    r2_sd  n_seeds
+       pairwise:marketing+defi           linear_regression   0.018681 0.004025 -0.643346 0.892878        5
+                   single:defi           linear_regression   0.018727 0.003791 -0.628609 0.800108        5
+      pairwise:blockchain+defi           linear_regression   0.018955 0.003632 -0.696958 0.882734        5
+      pairwise:tokenomics+defi           linear_regression   0.019099 0.003783 -0.719240 0.922241        5
+              single:marketing           linear_regression   0.019266 0.003643 -0.736646 0.872232        5
+       pairwise:marketing+defi     random_forest_regressor   0.019267 0.003907 -0.738214 0.900443        5
+ pairwise:marketing+blockchain           linear_regression   0.019451 0.003552 -0.790072 0.933460        5
+ pairwise:marketing+tokenomics     random_forest_regressor   0.019598 0.003715 -0.789780 0.891170        5
+ pairwise:marketing+tokenomics           linear_regression   0.019630 0.003657 -0.843578 1.049350        5
+              single:marketing gradient_boosting_regressor   0.019697 0.003732 -0.815873 0.900437        5
+             single:blockchain           linear_regression   0.019709 0.003455 -0.805813 0.836467        5
+              single:marketing     random_forest_regressor   0.019719 0.003418 -0.822728 0.877316        5
+             single:tokenomics           linear_regression   0.019792 0.003714 -0.813768 0.866309        5
+       pairwise:marketing+defi gradient_boosting_regressor   0.019801 0.003800 -0.847225 0.970036        5
+                   single:defi     random_forest_regressor   0.019828 0.003382 -0.808395 0.787528        5
+ pairwise:marketing+blockchain     random_forest_regressor   0.019957 0.003400 -0.872644 0.925237        5
+      pairwise:blockchain+defi     random_forest_regressor   0.020007 0.003966 -0.854627 0.890751        5
+pairwise:blockchain+tokenomics           linear_regression   0.020050 0.003565 -0.884546 0.936600        5
+                   single:defi gradient_boosting_regressor   0.020067 0.003256 -0.853464 0.780671        5
+      pairwise:tokenomics+defi     random_forest_regressor   0.020099 0.003526 -0.868615 0.868533        5
+ pairwise:marketing+tokenomics gradient_boosting_regressor   0.020250 0.003740 -0.920890 0.988892        5
+      pairwise:engagement+defi           linear_regression   0.020363 0.005926 -1.291569 2.228410        5
+      pairwise:blockchain+defi gradient_boosting_regressor   0.020489 0.003409 -0.980189 0.992718        5
+                all_integrated     random_forest_regressor   0.020549 0.005898 -1.215719 1.888793        5
+                all_integrated           linear_regression   0.020566 0.006385 -1.468729 2.644480        5
+      pairwise:tokenomics+defi gradient_boosting_regressor   0.020718 0.003413 -1.007732 0.982320        5
+             single:tokenomics gradient_boosting_regressor   0.020745 0.003679 -0.971224 0.849688        5
+             single:blockchain     random_forest_regressor   0.020773 0.003322 -1.008100 0.911392        5
+pairwise:blockchain+tokenomics     random_forest_regressor   0.020864 0.003383 -1.017216 0.898242        5
+       pairwise:marketing+defi           xgboost_regressor   0.020892 0.002737 -1.070241 1.042601        5
+ pairwise:marketing+blockchain gradient_boosting_regressor   0.021003 0.003172 -1.086172 1.062552        5
+ pairwise:marketing+tokenomics           xgboost_regressor   0.021058 0.003603 -1.124072 1.229605        5
+             single:tokenomics     random_forest_regressor   0.021137 0.003836 -1.038563 0.852085        5
+ pairwise:marketing+engagement           linear_regression   0.021151 0.005951 -1.513356 2.522452        5
+      pairwise:engagement+defi     random_forest_regressor   0.021179 0.006023 -1.384291 2.101183        5
+             single:engagement           linear_regression   0.021188 0.005603 -1.410008 2.192193        5
+pairwise:engagement+tokenomics           linear_regression   0.021205 0.005629 -1.415006 2.197827        5
+             single:blockchain gradient_boosting_regressor   0.021299 0.003346 -1.111808 0.958337        5
+pairwise:engagement+blockchain           linear_regression   0.021422 0.005680 -1.512334 2.371650        5
+              single:marketing           xgboost_regressor   0.021609 0.003466 -1.143397 0.916718        5
+ pairwise:marketing+blockchain           xgboost_regressor   0.021659 0.003323 -1.283019 1.360175        5
+                all_integrated           xgboost_regressor   0.021692 0.005862 -1.465689 2.122534        5
+pairwise:blockchain+tokenomics gradient_boosting_regressor   0.021722 0.002983 -1.206456 0.991513        5
+                all_integrated gradient_boosting_regressor   0.021743 0.005495 -1.462629 2.030172        5
+ pairwise:marketing+engagement     random_forest_regressor   0.021823 0.005774 -1.486689 2.120358        5
+      pairwise:blockchain+defi           xgboost_regressor   0.021894 0.003022 -1.304648 1.168301        5
+ pairwise:marketing+engagement gradient_boosting_regressor   0.022317 0.005578 -1.597100 2.240610        5
+      pairwise:engagement+defi gradient_boosting_regressor   0.022334 0.005586 -1.703979 2.449368        5
+             single:blockchain           xgboost_regressor   0.022543 0.002707 -1.422225 1.133046        5
+pairwise:engagement+tokenomics     random_forest_regressor   0.022600 0.005702 -1.677046 2.291125        5
+pairwise:blockchain+tokenomics           xgboost_regressor   0.022640 0.003499 -1.382792 1.072229        5
+pairwise:engagement+blockchain     random_forest_regressor   0.022653 0.005737 -1.714389 2.388708        5
+             single:engagement     random_forest_regressor   0.022813 0.005839 -1.748089 2.393655        5
+ pairwise:marketing+engagement           xgboost_regressor   0.022945 0.004961 -1.724085 2.248865        5
+pairwise:engagement+tokenomics gradient_boosting_regressor   0.023079 0.005287 -1.774736 2.329421        5
+             single:engagement gradient_boosting_regressor   0.023173 0.005044 -1.846463 2.467234        5
+pairwise:engagement+blockchain gradient_boosting_regressor   0.023367 0.005603 -1.908649 2.573389        5
+pairwise:engagement+blockchain           xgboost_regressor   0.023616 0.005397 -1.983958 2.631412        5
+      pairwise:engagement+defi           xgboost_regressor   0.023951 0.004266 -2.031045 2.417508        5
+      pairwise:tokenomics+defi           xgboost_regressor   0.024121 0.003155 -1.801051 1.329628        5
+             single:tokenomics           xgboost_regressor   0.024335 0.004804 -1.743685 1.189586        5
+                   single:defi           xgboost_regressor   0.024657 0.002007 -2.098555 1.827464        5
+pairwise:engagement+tokenomics           xgboost_regressor   0.024976 0.003806 -2.269317 2.535024        5
+             single:engagement           xgboost_regressor   0.026067 0.003289 -2.622616 2.814312        5
+
+==============================================================================
+PART 4 ÔÇö STATISTICAL TESTS SUMMARY
+==============================================================================
+
+--- results\statistical_tests\summary.json ---
+{
+  "experiments_processed": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E7"
+  ],
+  "n_boot": 1000,
+  "n_ci_rows": 306,
+  "n_paired_rows": 244,
+  "output_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\statistical_tests",
+  "results_root": "E:\\Publishing Projects\\repository\\IPUBID-Syn\\results\\metrics",
+  "timestamp_utc": "2026-12-11T01:09:29.233305+00:00"
+}
+
+--- results\statistical_tests\paired_tests_summary.json  MISSING ---
+
+--- results\summary\seed_coverage.json ---
+{
+  "E1_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 7,
+    "output": "results\\summary\\E1_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd",
+      "spearman_mean",
+      "spearman_sd"
+    ]
+  },
+  "E1_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E1_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "rmse_mean",
+      "rmse_sd",
+      "mae_mean",
+      "mae_sd",
+      "r2_mean",
+      "r2_sd",
+      "spearman_mean",
+      "spearman_sd"
+    ]
+  },
+  "E2_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E2_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E2_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E2_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E3_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E3_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "recall_at_k_mean",
+      "recall_at_k_sd"
+    ]
+  },
+  "E3_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E3_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "pr_auc_mean",
+      "pr_auc_sd",
+      "recall_at_k_mean",
+      "recall_at_k_sd"
+    ]
+  },
+  "E4_lightweight": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E4_lightweight.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "accuracy_mean",
+      "accuracy_sd",
+      "f1_mean",
+      "f1_sd",
+      "roc_auc_mean",
+      "roc_auc_sd",
+      "brier_mean",
+      "brier_sd"
+    ]
+  },
+  "E4_standard": {
+    "n_seeds": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ],
+    "n_folders": 5,
+    "output": "results\\summary\\E4_standard.csv",
+    "columns": [
+      "model",
+      "n_seeds",
+      "seeds",
+      "accuracy_mean",
+     
+
+==============================================================================
+PART 5 ÔÇö FIGURE FILES
+==============================================================================
+  fig04_dataset_distributions.jpg    294935 bytes
+  fig06_model_comparison.jpg    217259 bytes
+  fig07_anomaly_detection.jpg    136885 bytes
+  fig08_retention_analysis.jpg     99403 bytes
+  fig09_defi_calibration.jpg    183497 bytes
+  fig10_shap_summary.jpg    167629 bytes
+  fig11_rq6_comparison.jpg    229986 bytes
+  fig12_robustness.jpg    243247 bytes
+  fig13_ablation.jpg    125325 bytes
+  fig14_confidence_intervals.jpg    719173 bytes
+  fig15_decision_support.jpg    158743 bytes
+  fig15_seed_variation.jpg    176697 bytes
+  fig16_decision_support.jpg    142302 bytes
+  fig16_seed_variation.jpg    125356 bytes
+
+==============================================================================
+PART 6 ÔÇö E5 CALIBRATION COLUMN HEADER (for fig09 fix)
+==============================================================================
+
+results\metrics\E5_run_experiments_lightweight_20261227_162305_fbeb53\calibration_table.csv:
+bin,bin_low,bin_high,n,mean_predicted,observed_rate,gap,split,seed,fold,model
+0,-0.001992,0.0997,316,0.02149086438418586,0.0,-0.02149086438418586,primary,42,0,logistic_regression
+
+==============================================================================
+PART 7 ÔÇö E7 RECOMMENDATIONS COLUMN HEADER (for fig16 fix)
+==============================================================================
+
+results\metrics\E7_run_experiments_lightweight_20261227_162305_fbeb53\recommendations.csv:
+university_id,n_periods,mean_performance_score,std_performance_score,dominant_decision,n_distinct_decisions,rationale,topsis_rank,topsis_closeness
+U-0004,24,0.8675221666666667,0.01073570974857068,expand_token_loyalty_program,1,token_adoption_rate < 0.30,1,0.808782100104081

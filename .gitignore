@@ -82,3 +82,8 @@ Desktop.ini
 # Local secrets and machine-specific overrides
 .env
 config/local.yaml
+# Round 3 exclusions
+results/metrics/**/models/
+data/synthetic/*_seed*/
+*.joblib
+*.pkl
