@@ -87,3 +87,8 @@ results/metrics/**/models/
 data/synthetic/*_seed*/
 *.joblib
 *.pkl
+
+# Large files - excluded from git
+results/metrics/_archive/
+data/synthetic/lightweight/
+data/synthetic/standard/
